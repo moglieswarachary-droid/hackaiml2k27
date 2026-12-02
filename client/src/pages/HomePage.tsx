@@ -20,8 +20,8 @@ import {
   ConferenceMarquee,
   CyberCircuitBridge,
   DiagonalSlantCut,
-  GoldAllianceRibbon,
   IvoryToObsidianTransition,
+  OrbitalPartnerHalo,
   PrismChevronDivider,
   TerminalCommandSeam,
   WaveHorizonTransition,
@@ -540,7 +540,7 @@ export function HomePage() {
       {/* SECTION 9: VENUE — AK BLOCK */}
       <VenueSection />
 
-      <GoldAllianceRibbon />
+      <OrbitalPartnerHalo />
 
       {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#14171A) */}
       <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">

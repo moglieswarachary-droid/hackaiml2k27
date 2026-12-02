@@ -230,20 +230,56 @@ export function CampusRadarTransition() {
 }
 
 /* 6. Venue AK BLOCK (#0B0D0F) -> 08 Official Sponsorship Tiers (#14171A) */
-export function GoldAllianceRibbon() {
+export function OrbitalPartnerHalo() {
   return (
     <div
-      className="relative overflow-hidden border-y border-amber-400/20 bg-gradient-to-r from-[#0B0D0F] via-[#191610] to-[#0B0D0F] py-3 [.theme-light_&]:from-[#E5E0D3] [.theme-light_&]:via-[#EFE8D5] [.theme-light_&]:to-[#E5E0D3]"
+      className="relative overflow-hidden bg-[#0B0D0F] pt-3 [.theme-light_&]:bg-[#EAE6DC]"
       aria-hidden="true"
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 font-mono-tech text-[10px] tracking-[0.24em] sm:px-6">
-        <span className="text-amber-300/85 [.theme-light_&]:text-amber-700">
-          ◆ ECOSYSTEM ALLIANCE
-        </span>
-        <div className="mx-4 hidden h-px flex-1 bg-gradient-to-r from-transparent via-amber-400/50 to-transparent sm:block" />
-        <span className="text-[#C6FF45] [.theme-light_&]:text-[#0B0D0F]">
-          TIERS 01 — 04
-        </span>
+      <div className="relative h-16 w-full sm:h-20">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="block h-full w-full">
+          {/* Smooth stepped horizon into #14171A */}
+          <path
+            d="M0,80 L0,48 Q720,4 1440,48 L1440,80 Z"
+            className="fill-[#14171A] [.theme-light_&]:fill-[#DFDAD0]"
+          />
+          {/* Dual orbital vector arcs */}
+          <path
+            d="M0,48 Q720,4 1440,48"
+            fill="none"
+            stroke="#D4AF37"
+            strokeWidth="1.5"
+            strokeOpacity="0.65"
+          />
+          <path
+            d="M120,60 Q720,16 1320,60"
+            fill="none"
+            stroke="#C6FF45"
+            strokeWidth="1.25"
+            strokeDasharray="4 6"
+            strokeOpacity="0.55"
+          />
+          {/* Orbital apex nodes */}
+          <circle cx="360" cy="31" r="2.5" fill="#D4AF37" />
+          <circle cx="1080" cy="31" r="2.5" fill="#D4AF37" />
+        </svg>
+
+        {/* Animated sweeping light pulse along the horizon */}
+        <motion.div
+          className="pointer-events-none absolute top-4 h-1 w-28 rounded-full bg-gradient-to-r from-transparent via-[#C6FF45]/80 to-transparent blur-[1px]"
+          animate={{ x: ['-15%', '120%'] }}
+          transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
+        />
+
+        {/* Centered floating glass badge */}
+        <div className="pointer-events-none absolute inset-x-0 top-1/2 flex -translate-y-1/2 justify-center px-4">
+          <div className="inline-flex items-center gap-3 rounded-full border border-white/15 bg-[#0B0D0F]/90 px-4 py-1.5 font-mono-tech text-[10px] tracking-[0.22em] text-[#F5F3EC] shadow-[0_8px_24px_-8px_rgba(0,0,0,0.85)] backdrop-blur-md [.theme-light_&]:border-[#0B0D0F]/15 [.theme-light_&]:bg-[#F5F3EC]/95 [.theme-light_&]:text-[#0B0D0F]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#D4AF37]" />
+            <span>ECOSYSTEM PARTNERS</span>
+            <span className="text-white/25 [.theme-light_&]:text-[#0B0D0F]/25">•</span>
+            <span className="text-[#C6FF45] [.theme-light_&]:text-[#3D6B00]">TIERS 01–04</span>
+          </div>
+        </div>
       </div>
     </div>
   );
