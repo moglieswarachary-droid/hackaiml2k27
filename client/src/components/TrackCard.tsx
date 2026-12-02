@@ -59,7 +59,7 @@ export function TrackCard({
         to={`/tracks/${track.slug}`}
         className={`group flex h-full flex-col justify-between rounded-2xl border p-6 transition-all ${
           isDarkCard
-            ? 'border-[#0B0D0F] bg-[#997E67] text-[#F5F3EC] hover:border-[#C6FF45]'
+            ? 'border-[#0B0D0F] bg-[#E2A35B] text-[#F5F3EC] hover:border-[#C6FF45]'
             : 'border-[#0B0D0F]/10 bg-white text-[#0B0D0F] hover:border-[#0B0D0F]'
         }`}
       >
@@ -79,7 +79,7 @@ export function TrackCard({
             <div
               className={`flex h-9 w-9 items-center justify-center rounded-xl transition-colors ${
                 isDarkCard
-                  ? 'bg-[#856C57] text-[#F5F3EC] group-hover:text-[#C6FF45]'
+                  ? 'bg-[#D19149] text-[#F5F3EC] group-hover:text-[#C6FF45]'
                   : isCobalt
                   ? 'bg-[#596BFF]/10 text-[#596BFF]'
                   : 'bg-[#F5F3EC] text-[#0B0D0F]'

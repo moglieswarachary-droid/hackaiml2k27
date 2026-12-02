@@ -408,7 +408,7 @@ export function AdminPage() {
               value={searchQ}
               onChange={(e) => setSearchQ(e.target.value)}
               placeholder="Search ID, name, email, team..."
-              className="w-full rounded-xl border border-white/12 bg-[#856C57] py-2 pl-9 pr-3 text-xs text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+              className="w-full rounded-xl border border-white/12 bg-[#D19149] py-2 pl-9 pr-3 text-xs text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
             />
           </div>
         </div>
@@ -678,7 +678,7 @@ export function AdminPage() {
                 required
                 value={certForm.participantId}
                 onChange={(e) => setCertForm({ ...certForm, participantId: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2.5 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2.5 text-[#F5F3EC]"
               >
                 <option value="">Select Participant</option>
                 {participants.map((p) => (
@@ -690,7 +690,7 @@ export function AdminPage() {
               <select
                 value={certForm.type}
                 onChange={(e) => setCertForm({ ...certForm, type: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2.5 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2.5 text-[#F5F3EC]"
               >
                 <option value="PARTICIPATION">PARTICIPATION</option>
                 <option value="WINNER">WINNER</option>
@@ -702,7 +702,7 @@ export function AdminPage() {
                 required
                 value={certForm.title}
                 onChange={(e) => setCertForm({ ...certForm, title: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2.5 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2.5 text-[#F5F3EC]"
               />
               <label className="flex items-center gap-2 text-[#F5F3EC]">
                 <input
@@ -779,7 +779,7 @@ export function AdminPage() {
                   <p className="text-xs text-[#A6ABB1]">No contact enquiries received yet.</p>
                 ) : (
                   enquiries.map((e) => (
-                    <div key={e.id} className="rounded-xl border border-white/10 bg-[#997E67] p-4 text-xs">
+                    <div key={e.id} className="rounded-xl border border-white/10 bg-[#E2A35B] p-4 text-xs">
                       <div className="flex items-center justify-between gap-2">
                         <span className="font-semibold text-[#F5F3EC]">{e.name} ({e.email})</span>
                         <span
@@ -836,14 +836,14 @@ export function AdminPage() {
                   value={mailForm.to}
                   disabled={Boolean(replyTarget)}
                   onChange={(e) => setMailForm({ ...mailForm, to: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <input
                   required
                   placeholder="Email Subject"
                   value={mailForm.subject}
                   onChange={(e) => setMailForm({ ...mailForm, subject: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <textarea
                   required
@@ -851,7 +851,7 @@ export function AdminPage() {
                   placeholder="Write your message..."
                   value={mailForm.message}
                   onChange={(e) => setMailForm({ ...mailForm, message: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <div className="flex gap-2">
                   <button
@@ -884,7 +884,7 @@ export function AdminPage() {
                     <p className="text-[#A6ABB1]">No outgoing emails logged in this session.</p>
                   ) : (
                     emails.map((m, i) => (
-                      <div key={i} className="rounded-lg border border-white/10 bg-[#997E67] p-2.5">
+                      <div key={i} className="rounded-lg border border-white/10 bg-[#E2A35B] p-2.5">
                         <div className="font-semibold text-[#F5F3EC]">{m.subject}</div>
                         <div className="text-[#A6ABB1]">To: {m.to}</div>
                         {m.verifyUrl && (
@@ -909,7 +909,7 @@ export function AdminPage() {
                 <select
                   value={assignForm.judgeId}
                   onChange={(e) => setAssignForm({ ...assignForm, judgeId: e.target.value })}
-                  className="rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-xs text-[#F5F3EC]"
+                  className="rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-xs text-[#F5F3EC]"
                 >
                   <option value="">Select Judge</option>
                   {judges.map((j) => (
@@ -919,7 +919,7 @@ export function AdminPage() {
                 <select
                   value={assignForm.teamId}
                   onChange={(e) => setAssignForm({ ...assignForm, teamId: e.target.value })}
-                  className="rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-xs text-[#F5F3EC]"
+                  className="rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-xs text-[#F5F3EC]"
                 >
                   <option value="">Select Team</option>
                   {teams.map((t) => (
@@ -1027,12 +1027,12 @@ export function AdminPage() {
                 <input
                   value={probForm.title}
                   onChange={(e) => setProbForm({ ...probForm, title: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <select
                   value={probForm.trackId}
                   onChange={(e) => setProbForm({ ...probForm, trackId: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 >
                   {tracks.map((t) => (
                     <option key={t.id} value={t.id}>{t.name}</option>
@@ -1042,17 +1042,17 @@ export function AdminPage() {
                   rows={3}
                   value={probForm.description}
                   onChange={(e) => setProbForm({ ...probForm, description: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <input
                   value={probForm.requirements}
                   onChange={(e) => setProbForm({ ...probForm, requirements: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <input
                   value={probForm.expectedOutcomes}
                   onChange={(e) => setProbForm({ ...probForm, expectedOutcomes: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <div className="flex gap-2">
                   <button
@@ -1092,12 +1092,12 @@ export function AdminPage() {
                 placeholder="Sponsor / Partner Name"
                 value={sponsorForm.name}
                 onChange={(e) => setSponsorForm({ ...sponsorForm, name: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
               />
               <select
                 value={sponsorForm.category}
                 onChange={(e) => setSponsorForm({ ...sponsorForm, category: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
               >
                 {SPONSOR_TIERS.map((t) => (
                   <option key={t} value={t}>{t}</option>
@@ -1108,14 +1108,14 @@ export function AdminPage() {
                 placeholder="Website URL (optional)"
                 value={sponsorForm.websiteUrl}
                 onChange={(e) => setSponsorForm({ ...sponsorForm, websiteUrl: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
               />
               <textarea
                 rows={2}
                 placeholder="Description (optional)"
                 value={sponsorForm.description}
                 onChange={(e) => setSponsorForm({ ...sponsorForm, description: e.target.value })}
-                className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
               />
               <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 text-[#F5F3EC]">
                 <Upload className="h-4 w-4 text-[#C6FF45]" />
@@ -1140,7 +1140,7 @@ export function AdminPage() {
                 </p>
               ) : (
                 sponsors.map((s) => (
-                  <div key={s.id} className="flex items-center justify-between rounded-xl border border-white/10 bg-[#997E67] p-3">
+                  <div key={s.id} className="flex items-center justify-between rounded-xl border border-white/10 bg-[#E2A35B] p-3">
                     <div>
                       <div className="font-mono-tech text-[10px] text-[#C6FF45]">{s.category}</div>
                       <div className="font-semibold text-[#F5F3EC]">{s.name}</div>
@@ -1169,14 +1169,14 @@ export function AdminPage() {
               placeholder="Announcement Title"
               value={annForm.title}
               onChange={(e) => setAnnForm({ ...annForm, title: e.target.value })}
-              className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+              className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
             />
             <textarea
               rows={3}
               placeholder="Announcement Content"
               value={annForm.content}
               onChange={(e) => setAnnForm({ ...annForm, content: e.target.value })}
-              className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+              className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
             />
             <button
               onClick={async () => {
@@ -1203,7 +1203,7 @@ export function AdminPage() {
                 <input
                   value={cfgForm.hackathonName}
                   onChange={(e) => setCfgForm({ ...cfgForm, hackathonName: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -1212,7 +1212,7 @@ export function AdminPage() {
                   <input
                     value={cfgForm.edition}
                     onChange={(e) => setCfgForm({ ...cfgForm, edition: e.target.value })}
-                    className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                    className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                   />
                 </div>
                 <div>
@@ -1220,7 +1220,7 @@ export function AdminPage() {
                   <input
                     value={cfgForm.idPrefix}
                     onChange={(e) => setCfgForm({ ...cfgForm, idPrefix: e.target.value })}
-                    className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                    className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                   />
                 </div>
               </div>
@@ -1229,7 +1229,7 @@ export function AdminPage() {
                 <input
                   value={cfgForm.venue}
                   onChange={(e) => setCfgForm({ ...cfgForm, venue: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -1238,7 +1238,7 @@ export function AdminPage() {
                   <input
                     value={cfgForm.officialEmail}
                     onChange={(e) => setCfgForm({ ...cfgForm, officialEmail: e.target.value })}
-                    className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                    className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                   />
                 </div>
                 <div>
@@ -1246,7 +1246,7 @@ export function AdminPage() {
                   <input
                     value={cfgForm.emergencyContact}
                     onChange={(e) => setCfgForm({ ...cfgForm, emergencyContact: e.target.value })}
-                    className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                    className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                   />
                 </div>
               </div>
@@ -1272,7 +1272,7 @@ export function AdminPage() {
                   <Lock className="h-4 w-4 text-[#C6FF45]" />
                   Admin Security &amp; Password
                 </div>
-                <div className="rounded-xl border border-white/10 bg-[#997E67] p-3 font-mono-tech text-[11px] text-[#A6ABB1]">
+                <div className="rounded-xl border border-white/10 bg-[#E2A35B] p-3 font-mono-tech text-[11px] text-[#A6ABB1]">
                   <div>ADMIN ID: <span className="text-[#F5F3EC]">{user?.id}</span></div>
                   <div>EMAIL: <span className="text-[#C6FF45]">{user?.email}</span></div>
                   <div>SHORTCUT: <span className="text-[#F5F3EC]">Ctrl + Shift + A → /admin</span></div>
@@ -1283,7 +1283,7 @@ export function AdminPage() {
                   placeholder="Current Password"
                   value={pwForm.currentPassword}
                   onChange={(e) => setPwForm({ ...pwForm, currentPassword: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <input
                   required
@@ -1292,7 +1292,7 @@ export function AdminPage() {
                   placeholder="New Password (min 8 characters)"
                   value={pwForm.newPassword}
                   onChange={(e) => setPwForm({ ...pwForm, newPassword: e.target.value })}
-                  className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3 py-2 text-[#F5F3EC]"
+                  className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3 py-2 text-[#F5F3EC]"
                 />
                 <button
                   type="submit"
