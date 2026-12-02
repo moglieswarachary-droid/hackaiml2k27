@@ -7,6 +7,7 @@ import { PageSkeleton } from './components/PageSkeleton';
 import { RoboChatbot } from './components/RoboChatbot';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { EventProvider } from './context/EventContext';
+import { ThemeProvider } from './context/ThemeContext';
 import { AboutPage } from './pages/AboutPage';
 import { HomePage } from './pages/HomePage';
 import { LoginPage } from './pages/LoginPage';
@@ -171,8 +172,9 @@ function ProtectedRoute({
 export function App() {
   return (
     <BrowserRouter>
-      <AuthProvider>
-        <EventProvider>
+      <ThemeProvider>
+        <AuthProvider>
+          <EventProvider>
           <GlobalShortcuts />
           <div className="flex min-h-screen flex-col bg-[#0B0D0F] text-[#F5F3EC]">
             <Navbar />
@@ -239,11 +241,12 @@ export function App() {
                 </Routes>
               </Suspense>
             </main>
-            <Footer />
-            <RoboChatbot />
-          </div>
+          <Footer />
+          <RoboChatbot />
+        </div>
         </EventProvider>
       </AuthProvider>
+      </ThemeProvider>
     </BrowserRouter>
   );
 }

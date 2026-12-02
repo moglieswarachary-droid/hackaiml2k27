@@ -10,17 +10,21 @@ export async function seedDatabase() {
       hackathonName: 'ZERO-ONE HACKATHON',
       tagline: 'BEYOND THE BINARY.',
       venue: 'AK BLOCK, Kuppam Engineering College, Kuppam, Andhra Pradesh, India',
+      eventStartDate: new Date('2027-01-27T09:00:00+05:30'),
+      eventEndDate: new Date('2027-01-28T17:00:00+05:30'),
     },
     create: {
       id: 'default',
       hackathonName: 'ZERO-ONE HACKATHON',
-      edition: '2026',
+      edition: '2027',
       tagline: 'BEYOND THE BINARY.',
-      idPrefix: 'KEC26',
+      idPrefix: 'KEC27',
       institutionName: 'Kuppam Engineering College',
       departmentName:
         'Computer Science and Engineering (Artificial Intelligence & Machine Learning)',
       venue: 'AK BLOCK, Kuppam Engineering College, Kuppam, Andhra Pradesh, India',
+      eventStartDate: new Date('2027-01-27T09:00:00+05:30'),
+      eventEndDate: new Date('2027-01-28T17:00:00+05:30'),
       minTeamSize: 2,
       maxTeamSize: 4,
       registrationFeeEnabled: false,
@@ -266,36 +270,74 @@ export async function seedDatabase() {
     });
   }
 
-  // 4. Seed Event Schedule structure (configurable dates)
-  const scheduleCount = await prisma.eventSchedule.count();
-  if (scheduleCount === 0) {
-    const base = new Date('2027-02-15T09:00:00+05:30').getTime();
-    const hour = 3600 * 1000;
-    const phases = [
-      { title: 'Registration Window Opens', phase: 'Registration', offsetHours: -24 * 30, venue: 'Online Portal' },
-      { title: 'Shortlisting & Team Confirmation', phase: 'Shortlisting', offsetHours: -24 * 5, venue: 'Online Portal' },
-      { title: 'Check-In & Inauguration Ceremony', phase: 'Inauguration', offsetHours: 0, venue: 'Main Auditorium, KEC' },
-      { title: 'Hackathon Commencement', phase: 'Hacking', offsetHours: 1.5, venue: 'CSE (AI & ML) Innovation Labs' },
-      { title: 'Mentoring Round I', phase: 'Mentoring', offsetHours: 6, venue: 'Innovation Labs' },
-      { title: 'Mid-Point Review Round', phase: 'Review', offsetHours: 14, venue: 'Review Bay' },
-      { title: 'Final Project Submission Deadline', phase: 'Evaluation', offsetHours: 24, venue: 'Platform Portal' },
-      { title: 'Final Jury Presentation', phase: 'Finale', offsetHours: 26, venue: 'Main Auditorium, KEC' },
-      { title: 'Winner Announcement & Valedictory', phase: 'Valedictory', offsetHours: 29, venue: 'Main Auditorium, KEC' },
-    ];
-    for (let i = 0; i < phases.length; i++) {
-      const ph = phases[i];
-      await prisma.eventSchedule.create({
-        data: {
-          title: ph.title,
-          phase: ph.phase,
-          description: `Configurable schedule item for ${ph.phase}. Update exact date & time in Admin Control Centre.`,
-          startTime: new Date(base + ph.offsetHours * hour),
-          venue: ph.venue,
-          orderIndex: i + 1,
-          isPublished: true,
-        },
-      });
-    }
+  // 4. Seed Event Schedule for January 27 & 28, 2027
+  await prisma.eventSchedule.deleteMany({});
+  const phases = [
+    {
+      title: 'Registration & Check-In Desk Opens',
+      phase: 'Registration',
+      description: 'Team verification, QR badge scan, and kit distribution at AK BLOCK.',
+      startTime: new Date('2027-01-27T08:30:00+05:30'),
+      venue: 'AK BLOCK, Kuppam Engineering College',
+    },
+    {
+      title: 'Inauguration & Problem Briefing',
+      phase: 'Inauguration',
+      description: 'Official kickoff of ZERO-ONE HACKATHON by KEC & CSE (AI & ML) leadership.',
+      startTime: new Date('2027-01-27T09:30:00+05:30'),
+      venue: 'AK BLOCK Auditorium, KEC',
+    },
+    {
+      title: 'Hackathon Build Phase I Begins',
+      phase: 'Hacking',
+      description: 'Teams begin architecting and building solutions across the 3 official challenges.',
+      startTime: new Date('2027-01-27T10:30:00+05:30'),
+      venue: 'AK BLOCK Innovation Bays',
+    },
+    {
+      title: 'Mentoring & Architecture Review I',
+      phase: 'Mentoring',
+      description: '1-on-1 feedback from AI/ML faculty and industry mentors.',
+      startTime: new Date('2027-01-27T16:00:00+05:30'),
+      venue: 'AK BLOCK Innovation Bays',
+    },
+    {
+      title: 'Mid-Point Progress Evaluation',
+      phase: 'Review',
+      description: 'Checkpoint validation of prototype architecture and implementation.',
+      startTime: new Date('2027-01-28T09:00:00+05:30'),
+      venue: 'AK BLOCK Review Desk',
+    },
+    {
+      title: 'Final Project Submission Deadline',
+      phase: 'Evaluation',
+      description: 'Lock GitHub repositories, live demos, and presentation decks on the portal.',
+      startTime: new Date('2027-01-28T12:30:00+05:30'),
+      venue: 'ZERO-ONE Platform Portal',
+    },
+    {
+      title: 'Final Jury Presentation',
+      phase: 'Finale',
+      description: 'Shortlisted teams present live demos to the technical jury.',
+      startTime: new Date('2027-01-28T14:00:00+05:30'),
+      venue: 'AK BLOCK Auditorium, KEC',
+    },
+    {
+      title: 'Winner Announcement & Valedictory',
+      phase: 'Valedictory',
+      description: 'Prize distribution, merit certificates, and closing ceremony.',
+      startTime: new Date('2027-01-28T16:30:00+05:30'),
+      venue: 'AK BLOCK Auditorium, KEC',
+    },
+  ];
+  for (let i = 0; i < phases.length; i++) {
+    await prisma.eventSchedule.create({
+      data: {
+        ...phases[i],
+        orderIndex: i + 1,
+        isPublished: true,
+      },
+    });
   }
 
   // 5. Seed FAQs

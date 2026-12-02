@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { motion, useScroll, useSpring } from 'framer-motion';
-import { ArrowUpRight, Menu, UserCheck, X } from 'lucide-react';
+import { ArrowUpRight, Menu, Moon, Sun, UserCheck, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useTheme } from '../context/ThemeContext';
 import { ZeroOneLogo } from './ZeroOneLogo';
 
 const publicLinks = [
@@ -20,6 +21,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { user } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 180, damping: 28, restDelta: 0.001 });
 
@@ -39,7 +41,7 @@ export function Navbar() {
         }`}
       >
         <Link to="/" aria-label="ZERO-ONE Hackathon Home" className="shrink-0">
-          <ZeroOneLogo />
+          <ZeroOneLogo light={theme === 'light'} />
         </Link>
 
         <nav className="hidden items-center gap-5 xl:gap-7 lg:flex" aria-label="Main navigation">
@@ -65,7 +67,17 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden shrink-0 items-center gap-3 lg:flex">
+        <div className="hidden shrink-0 items-center gap-2.5 lg:flex">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            title={theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-[#F5F3EC] transition hover:border-[#C6FF45] cursor-pointer"
+          >
+            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#C6FF45]" /> : <Moon className="h-4 w-4" />}
+          </button>
+
           {user?.participantId && (
             <Link
               to="/dashboard"
@@ -85,14 +97,24 @@ export function Navbar() {
           </Link>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          className="rounded-xl border border-white/15 bg-white/5 p-2.5 text-[#F5F3EC] lg:hidden"
-          aria-label="Toggle navigation menu"
-        >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-[#F5F3EC] cursor-pointer"
+          >
+            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#C6FF45]" /> : <Moon className="h-4 w-4" />}
+          </button>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            className="rounded-xl border border-white/15 bg-white/5 p-2.5 text-[#F5F3EC]"
+            aria-label="Toggle navigation menu"
+          >
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {/* Razor-thin #C6FF45 scroll-progress indicator */}

@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { Countdown } from '../components/Countdown';
+import { HeroCountdown3D } from '../components/HeroCountdown3D';
 import { SponsorItem, SponsorShowcase } from '../components/SponsorShowcase';
 import { VenueSection } from '../components/VenueSection';
 import { useEvent } from '../context/EventContext';
@@ -105,72 +106,79 @@ export function HomePage() {
   return (
     <div className="w-full overflow-x-hidden">
       {/* SECTION 1: HERO (#0B0D0F) */}
-      <section className="relative border-b border-white/10 bg-[#0B0D0F] zo-grid-dark pt-12 pb-16 sm:pt-20 sm:pb-24">
+      <section className="relative border-b border-white/10 bg-[#0B0D0F] zo-grid-dark pt-12 pb-16 sm:pt-18 sm:pb-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55 }}
-            className="max-w-4xl"
-          >
-            <div className="inline-flex max-w-full flex-wrap items-center gap-2.5 font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#A6ABB1]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C6FF45]" />
-              <span>National Level Hackathon</span>
-              <span className="text-[#292D32]">/</span>
-              <span className="text-[#F5F3EC]">Kuppam Engineering College • CSE (AI &amp; ML)</span>
-            </div>
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55 }}
+              className="min-w-0 lg:col-span-7"
+            >
+              <div className="inline-flex max-w-full flex-wrap items-center gap-2.5 font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#A6ABB1]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#C6FF45]" />
+                <span>National Level Hackathon</span>
+                <span className="text-[#292D32]">/</span>
+                <span className="text-[#F5F3EC]">Kuppam Engineering College • CSE (AI &amp; ML)</span>
+              </div>
 
-            <h1 className="mt-6 font-display text-[clamp(2.5rem,6vw,5rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-[#F5F3EC]">
-              ZERO-ONE
-              <span className="mt-2 block font-normal text-[#A6ABB1]">
-                BEYOND THE <span className="text-[#C6FF45]">BINARY.</span>
-              </span>
-            </h1>
+              <h1 className="mt-6 font-display text-[clamp(2.35rem,5.4vw,4.35rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#F5F3EC]">
+                ZERO-ONE
+                <span className="mt-2 block font-normal text-[#A6ABB1]">
+                  BEYOND THE <span className="text-[#C6FF45]">BINARY.</span>
+                </span>
+              </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#A6ABB1] sm:text-xl">
-              The future is computed. Join student engineers and AI researchers at{' '}
-              <span className="text-[#F5F3EC]">Kuppam Engineering College</span> to architect intelligent systems and ship production software inside <span className="text-[#F5F3EC]">AK BLOCK</span>.
-            </p>
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#A6ABB1] sm:text-lg">
+                The future is computed. Join student engineers and AI researchers at{' '}
+                <span className="text-[#F5F3EC]">Kuppam Engineering College</span> to architect intelligent systems and ship production software inside <span className="text-[#F5F3EC]">AK BLOCK</span>.
+              </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link
-                to="/register"
-                className="inline-flex items-center gap-2.5 rounded-xl bg-[#F5F3EC] px-6 py-3.5 text-sm font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45]"
-              >
-                <span>Register Now</span>
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
-              <Link
-                to="/tracks"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3.5 text-sm font-medium text-[#F5F3EC] transition hover:border-[#F5F3EC]/50 hover:bg-white/[0.04]"
-              >
-                <Compass className="h-4 w-4 text-[#596BFF]" />
-                <span>Explore Tracks</span>
-              </Link>
-            </div>
-          </motion.div>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Link
+                  to="/register"
+                  className="inline-flex items-center gap-2.5 rounded-xl bg-[#F5F3EC] px-6 py-3.5 text-sm font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45]"
+                >
+                  <span>Register Now</span>
+                  <ArrowUpRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  to="/tracks"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3.5 text-sm font-medium text-[#F5F3EC] transition hover:border-[#F5F3EC]/50 hover:bg-white/[0.04]"
+                >
+                  <Compass className="h-4 w-4 text-[#596BFF]" />
+                  <span>Explore Tracks</span>
+                </Link>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.65, delay: 0.1 }}
+              className="min-w-0 lg:col-span-5"
+            >
+              <HeroCountdown3D />
+            </motion.div>
+          </div>
 
           {/* BELOW HERO: CLEAN ARCHITECTURAL EVENT INFORMATION STRIP */}
           <div className="mt-14 grid gap-6 border-t border-white/12 pt-8 sm:grid-cols-2 lg:grid-cols-4">
             <div className="min-w-0">
               <div className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#A6ABB1]">
-                Event Date
+                Event Dates
               </div>
               <div className="mt-2 font-display text-sm font-medium text-[#F5F3EC]">
-                {config?.eventStartDate
-                  ? new Date(config.eventStartDate).toLocaleDateString('en-IN', {
-                      dateStyle: 'long',
-                    })
-                  : 'Details announced soon'}
+                January 27 – 28, 2027
               </div>
             </div>
 
             <div className="min-w-0 lg:border-l lg:border-white/10 lg:pl-6">
               <div className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#A6ABB1]">
-                Countdown
+                Countdown to Jan 28
               </div>
               <div className="mt-2">
-                <Countdown targetDate={config?.eventStartDate ?? null} />
+                <Countdown targetDate="2027-01-28T09:00:00+05:30" />
               </div>
             </div>
 
