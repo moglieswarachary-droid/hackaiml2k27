@@ -12,7 +12,7 @@ const TICKER_ITEMS = [
 export function ConferenceMarquee() {
   const repeated = [...TICKER_ITEMS, ...TICKER_ITEMS, ...TICKER_ITEMS];
   return (
-    <div className="relative overflow-hidden border-y border-white/10 bg-[#330D20] py-3.5 text-[#F5F3EC]">
+    <div className="relative overflow-hidden border-y border-white/10 bg-[#14171A] py-3.5 text-[#F5F3EC]">
       <motion.div
         className="flex w-max items-center gap-8 whitespace-nowrap font-mono-tech text-[11px] font-medium uppercase tracking-[0.22em]"
         animate={{ x: ['0%', '-33.333%'] }}
@@ -45,7 +45,7 @@ export function IvoryToObsidianTransition() {
       >
         <polygon
           points="0,48 0,18 320,18 356,48 1084,48 1120,18 1440,18 1440,48"
-          className="fill-[#240916] [.theme-light_&]:fill-[#E5E0D3]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#E5E0D3]"
         />
         <line
           x1="356"
@@ -61,11 +61,11 @@ export function IvoryToObsidianTransition() {
   );
 }
 
-/* 1. 02 Why Participate (#0B0D0F) -> 04 Official Challenges (#330D20) */
+/* 1. 02 Why Participate (#0B0D0F) -> 04 Official Challenges (#14171A) */
 export function CyberCircuitBridge() {
   return (
     <div
-      className="relative overflow-hidden bg-[#240916] text-[#F5F3EC] [.theme-light_&]:bg-[#EAE6DC] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden bg-[#0B0D0F] text-[#F5F3EC] [.theme-light_&]:bg-[#EAE6DC] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-2 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] [.theme-light_&]:text-[#292D32]/70 sm:px-6">
@@ -79,7 +79,7 @@ export function CyberCircuitBridge() {
         <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="block h-full w-full">
           <path
             d="M0,56 L0,28 L240,28 L268,12 L520,12 L548,28 L892,28 L920,12 L1172,12 L1200,28 L1440,28 L1440,56 Z"
-            className="fill-[#330D20] [.theme-light_&]:fill-[#DFDAD0]"
+            className="fill-[#14171A] [.theme-light_&]:fill-[#DFDAD0]"
           />
           <polyline
             points="0,28 240,28 268,12 520,12 548,28 892,28 920,12 1172,12 1200,28 1440,28"
@@ -103,10 +103,10 @@ export function CyberCircuitBridge() {
   );
 }
 
-/* 2. 04 Official Challenges (#330D20) -> 05 Execution Roadmap (#F5F3EC) */
+/* 2. 04 Official Challenges (#14171A) -> 05 Execution Roadmap (#F5F3EC) */
 export function WaveHorizonTransition() {
   return (
-    <div className="relative overflow-hidden bg-[#330D20] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
+    <div className="relative overflow-hidden bg-[#14171A] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-1 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] sm:px-6">
         <span>24H SPRINT // JAN 27–28</span>
         <span className="text-[#C6FF45]">EXECUTION TIMELINE ↓</span>
@@ -144,7 +144,7 @@ export function PrismChevronDivider() {
       <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="block h-10 w-full sm:h-14">
         <polygon
           points="0,56 0,24 360,44 720,8 1080,44 1440,24 1440,56"
-          className="fill-[#240916] [.theme-light_&]:fill-[#DFDAD0]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#DFDAD0]"
         />
         <polyline
           points="0,24 360,44 720,8 1080,44 1440,24"
@@ -163,7 +163,7 @@ export function PrismChevronDivider() {
 export function BarcodeScannerSeam() {
   return (
     <div
-      className="relative overflow-hidden border-y border-white/10 bg-[#240916] py-3 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden border-y border-white/10 bg-[#0B0D0F] py-3 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
@@ -214,7 +214,7 @@ export function CampusRadarTransition() {
       <svg viewBox="0 0 1440 52" preserveAspectRatio="none" className="block h-10 w-full sm:h-12">
         <path
           d="M0,52 L0,34 Q720,-8 1440,34 L1440,52 Z"
-          className="fill-[#240916] [.theme-light_&]:fill-[#DFDAD0]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#DFDAD0]"
         />
         <path
           d="M0,34 Q720,-8 1440,34"
@@ -229,71 +229,30 @@ export function CampusRadarTransition() {
   );
 }
 
-/* 6. Venue AK BLOCK (#0B0D0F) -> 08 Official Sponsorship Tiers (#330D20) */
+/* 6. Venue AK BLOCK (#0B0D0F) -> 08 Official Sponsorship Tiers (#14171A) */
 export function GoldAllianceRibbon() {
   return (
     <div
-      className="relative overflow-hidden bg-[#240916] pt-3 [.theme-light_&]:bg-[#DFDAD0]"
+      className="relative overflow-hidden border-y border-amber-400/20 bg-gradient-to-r from-[#0B0D0F] via-[#191610] to-[#0B0D0F] py-3 [.theme-light_&]:from-[#E5E0D3] [.theme-light_&]:via-[#EFE8D5] [.theme-light_&]:to-[#E5E0D3]"
       aria-hidden="true"
     >
-      {/* Dual-Orbit Horizon & Shimmering Crown Divider */}
-      <div className="relative h-14 w-full sm:h-16">
-        <svg viewBox="0 0 1440 64" preserveAspectRatio="none" className="block h-full w-full">
-          <defs>
-            <linearGradient id="goldOrbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#FBBF24" stopOpacity="0.1" />
-              <stop offset="35%" stopColor="#FBBF24" stopOpacity="0.85" />
-              <stop offset="50%" stopColor="#C6FF45" stopOpacity="0.95" />
-              <stop offset="65%" stopColor="#FBBF24" stopOpacity="0.85" />
-              <stop offset="100%" stopColor="#FBBF24" stopOpacity="0.1" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M0,64 L0,46 Q720,4 1440,46 L1440,64 Z"
-            className="fill-[#330D20] [.theme-light_&]:fill-[#EAE6DC]"
-          />
-          <path
-            d="M0,46 Q720,4 1440,46"
-            fill="none"
-            stroke="url(#goldOrbitGrad)"
-            strokeWidth="2"
-          />
-          <path
-            d="M0,54 Q720,16 1440,54"
-            fill="none"
-            stroke="#FBBF24"
-            strokeOpacity="0.28"
-            strokeWidth="1"
-            strokeDasharray="4 6"
-          />
-          <circle cx="360" cy="31" r="2.5" fill="#FBBF24" />
-          <circle cx="1080" cy="31" r="2.5" fill="#FBBF24" />
-        </svg>
-
-        {/* Animated orbital shimmer pulse */}
-        <motion.div
-          className="pointer-events-none absolute top-[22px] h-[3px] w-28 rounded-full bg-gradient-to-r from-transparent via-amber-300 to-transparent"
-          animate={{ x: ['-15%', '115%'] }}
-          transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-        />
-
-        {/* Centered floating glass badge */}
-        <div className="pointer-events-none absolute inset-x-0 top-1.5 flex justify-center px-4">
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-amber-400/35 bg-[#330D20]/90 px-4 py-1 font-mono-tech text-[10px] tracking-[0.22em] text-amber-300 shadow-[0_0_24px_rgba(251,191,36,0.16)] backdrop-blur-md [.theme-light_&]:border-amber-600/35 [.theme-light_&]:bg-[#F5F3EC]/95 [.theme-light_&]:text-amber-800">
-            <span className="h-1.5 w-1.5 rotate-45 bg-[#C6FF45] [.theme-light_&]:bg-amber-600" />
-            <span>ECOSYSTEM PARTNERS • 04 TIERS</span>
-            <span className="h-1.5 w-1.5 rotate-45 bg-[#C6FF45] [.theme-light_&]:bg-amber-600" />
-          </div>
-        </div>
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 font-mono-tech text-[10px] tracking-[0.24em] sm:px-6">
+        <span className="text-amber-300/85 [.theme-light_&]:text-amber-700">
+          ◆ ECOSYSTEM ALLIANCE
+        </span>
+        <div className="mx-4 hidden h-px flex-1 bg-gradient-to-r from-transparent via-amber-400/50 to-transparent sm:block" />
+        <span className="text-[#C6FF45] [.theme-light_&]:text-[#0B0D0F]">
+          TIERS 01 — 04
+        </span>
       </div>
     </div>
   );
 }
 
-/* 7. 08 Official Sponsorship Tiers (#330D20) -> 09 Leadership (#F5F3EC) */
+/* 7. 08 Official Sponsorship Tiers (#14171A) -> 09 Leadership (#F5F3EC) */
 export function DiagonalSlantCut() {
   return (
-    <div className="relative overflow-hidden bg-[#330D20] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
+    <div className="relative overflow-hidden bg-[#14171A] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-1 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] sm:px-6">
         <span>KEC // CSE (AI &amp; ML)</span>
         <span className="hidden sm:inline text-[#C6FF45]">ORGANIZING CORE ↓</span>
@@ -311,7 +270,7 @@ export function DiagonalSlantCut() {
 export function TerminalCommandSeam() {
   return (
     <div
-      className="relative overflow-hidden border-t border-[#0B0D0F]/10 bg-[#240916] py-3.5 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden border-t border-[#0B0D0F]/10 bg-[#0B0D0F] py-3.5 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 font-mono-tech text-[11px] sm:px-6">
