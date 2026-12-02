@@ -56,7 +56,7 @@ export function VerifyCredentialSkeleton() {
             <div className="h-5 w-48 rounded bg-[#292D32]" />
           </div>
         </div>
-        <div className="mt-6 space-y-3 rounded-2xl border border-white/10 bg-[#E2A35B] p-5">
+        <div className="mt-6 space-y-3 rounded-2xl border border-white/10 bg-[#0B0D0F] p-5">
           <div className="h-4 w-full rounded bg-[#D19149]" />
           <div className="h-4 w-5/6 rounded bg-[#D19149]" />
           <div className="h-4 w-4/6 rounded bg-[#D19149]" />

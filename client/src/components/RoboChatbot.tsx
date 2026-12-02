@@ -171,12 +171,12 @@ export function RoboChatbot() {
               exit={{ opacity: 0, y: 10, scale: 0.96 }}
               transition={{ duration: 0.2 }}
               onPointerDownCapture={(e) => e.stopPropagation()}
-              className="mb-3 flex h-[480px] w-[calc(100vw-24px)] max-w-[376px] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#E2A35B]/95 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
+              className="mb-3 flex h-[480px] w-[calc(100vw-24px)] max-w-[376px] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#0B0D0F]/95 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
             >
               {/* Clean Header */}
               <div className="flex items-center justify-between border-b border-white/10 bg-[#D19149] px-4 py-3">
                 <div className="flex items-center gap-2.5">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#E2A35B]">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#0B0D0F]">
                     <RoboSvgIcon size={22} />
                   </div>
                   <div>
@@ -220,7 +220,7 @@ export function RoboChatbot() {
               </div>
 
               {/* Clean Segmented 5-Language Bar (No Scrollbar) */}
-              <div className="grid grid-cols-5 gap-1 border-b border-white/10 bg-[#E2A35B] p-1.5">
+              <div className="grid grid-cols-5 gap-1 border-b border-white/10 bg-[#0B0D0F] p-1.5">
                 {LANGUAGES.map((l) => (
                   <button
                     key={l.code}
@@ -304,7 +304,7 @@ export function RoboChatbot() {
                     key={t.intent}
                     type="button"
                     onClick={() => handleQuickTopic(t.label)}
-                    className="rounded-lg border border-white/10 bg-[#E2A35B] px-2.5 py-1 text-[11px] text-[#A6ABB1] transition hover:border-white/25 hover:text-[#F5F3EC] cursor-pointer"
+                    className="rounded-lg border border-white/10 bg-[#0B0D0F] px-2.5 py-1 text-[11px] text-[#A6ABB1] transition hover:border-white/25 hover:text-[#F5F3EC] cursor-pointer"
                   >
                     {t.label}
                   </button>
@@ -314,7 +314,7 @@ export function RoboChatbot() {
               {/* Input */}
               <form
                 onSubmit={handleSubmit}
-                className="flex items-center gap-2 border-t border-white/10 bg-[#E2A35B] px-3.5 py-2.5"
+                className="flex items-center gap-2 border-t border-white/10 bg-[#0B0D0F] px-3.5 py-2.5"
               >
                 <input
                   value={input}

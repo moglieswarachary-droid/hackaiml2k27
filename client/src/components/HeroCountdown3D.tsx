@@ -83,7 +83,7 @@ export function HeroCountdown3D() {
             <div
               key={u.label}
               style={{ transform: 'translateZ(20px)' }}
-              className="rounded-2xl border border-white/12 bg-[#E2A35B]/75 p-3.5 text-center shadow-inner backdrop-blur-md"
+              className="rounded-2xl border border-white/12 bg-[#0B0D0F]/75 p-3.5 text-center shadow-inner backdrop-blur-md"
             >
               <div className="font-mono-tech text-2xl font-semibold tracking-tight text-[#F5F3EC] sm:text-3xl">
                 {String(u.value).padStart(2, '0')}

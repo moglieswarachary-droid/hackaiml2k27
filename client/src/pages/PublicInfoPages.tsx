@@ -396,7 +396,7 @@ export function ContactPage() {
             placeholder="Your Full Name"
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <input
             required
@@ -404,14 +404,14 @@ export function ContactPage() {
             placeholder="Email Address"
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <input
             required
             placeholder="Subject"
             value={form.subject}
             onChange={(e) => setForm({ ...form, subject: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <textarea
             required
@@ -419,7 +419,7 @@ export function ContactPage() {
             placeholder="How can we help?"
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#E2A35B] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <button
             type="submit"

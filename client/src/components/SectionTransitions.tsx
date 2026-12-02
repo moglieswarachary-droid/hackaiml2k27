@@ -12,7 +12,7 @@ const TICKER_ITEMS = [
 export function ConferenceMarquee() {
   const repeated = [...TICKER_ITEMS, ...TICKER_ITEMS, ...TICKER_ITEMS];
   return (
-    <div className="relative overflow-hidden border-y border-white/10 bg-[#D19149] py-3.5 text-[#F5F3EC]">
+    <div className="relative overflow-hidden border-y border-white/10 bg-[#14171A] py-3.5 text-[#F5F3EC]">
       <motion.div
         className="flex w-max items-center gap-8 whitespace-nowrap font-mono-tech text-[11px] font-medium uppercase tracking-[0.22em]"
         animate={{ x: ['0%', '-33.333%'] }}
@@ -45,7 +45,7 @@ export function IvoryToObsidianTransition() {
       >
         <polygon
           points="0,48 0,18 320,18 356,48 1084,48 1120,18 1440,18 1440,48"
-          className="fill-[#E2A35B] [.theme-light_&]:fill-[#E5E0D3]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#E5E0D3]"
         />
         <line
           x1="356"
@@ -61,11 +61,11 @@ export function IvoryToObsidianTransition() {
   );
 }
 
-/* 1. 02 Why Participate (#0B0D0F) -> 04 Official Challenges (#D19149) */
+/* 1. 02 Why Participate (#0B0D0F) -> 04 Official Challenges (#14171A) */
 export function CyberCircuitBridge() {
   return (
     <div
-      className="relative overflow-hidden bg-[#E2A35B] text-[#F5F3EC] [.theme-light_&]:bg-[#EAE6DC] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden bg-[#0B0D0F] text-[#F5F3EC] [.theme-light_&]:bg-[#EAE6DC] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-2 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] [.theme-light_&]:text-[#292D32]/70 sm:px-6">
@@ -79,7 +79,7 @@ export function CyberCircuitBridge() {
         <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="block h-full w-full">
           <path
             d="M0,56 L0,28 L240,28 L268,12 L520,12 L548,28 L892,28 L920,12 L1172,12 L1200,28 L1440,28 L1440,56 Z"
-            className="fill-[#D19149] [.theme-light_&]:fill-[#DFDAD0]"
+            className="fill-[#14171A] [.theme-light_&]:fill-[#DFDAD0]"
           />
           <polyline
             points="0,28 240,28 268,12 520,12 548,28 892,28 920,12 1172,12 1200,28 1440,28"
@@ -103,10 +103,10 @@ export function CyberCircuitBridge() {
   );
 }
 
-/* 2. 04 Official Challenges (#D19149) -> 05 Execution Roadmap (#F5F3EC) */
+/* 2. 04 Official Challenges (#14171A) -> 05 Execution Roadmap (#F5F3EC) */
 export function WaveHorizonTransition() {
   return (
-    <div className="relative overflow-hidden bg-[#D19149] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
+    <div className="relative overflow-hidden bg-[#14171A] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-1 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] sm:px-6">
         <span>24H SPRINT // JAN 27–28</span>
         <span className="text-[#C6FF45]">EXECUTION TIMELINE ↓</span>
@@ -144,7 +144,7 @@ export function PrismChevronDivider() {
       <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="block h-10 w-full sm:h-14">
         <polygon
           points="0,56 0,24 360,44 720,8 1080,44 1440,24 1440,56"
-          className="fill-[#E2A35B] [.theme-light_&]:fill-[#DFDAD0]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#DFDAD0]"
         />
         <polyline
           points="0,24 360,44 720,8 1080,44 1440,24"
@@ -163,7 +163,7 @@ export function PrismChevronDivider() {
 export function BarcodeScannerSeam() {
   return (
     <div
-      className="relative overflow-hidden border-y border-white/10 bg-[#E2A35B] py-3 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden border-y border-white/10 bg-[#0B0D0F] py-3 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
@@ -214,7 +214,7 @@ export function CampusRadarTransition() {
       <svg viewBox="0 0 1440 52" preserveAspectRatio="none" className="block h-10 w-full sm:h-12">
         <path
           d="M0,52 L0,34 Q720,-8 1440,34 L1440,52 Z"
-          className="fill-[#E2A35B] [.theme-light_&]:fill-[#DFDAD0]"
+          className="fill-[#0B0D0F] [.theme-light_&]:fill-[#DFDAD0]"
         />
         <path
           d="M0,34 Q720,-8 1440,34"
@@ -229,11 +229,11 @@ export function CampusRadarTransition() {
   );
 }
 
-/* 6. Venue AK BLOCK (#0B0D0F) -> 08 Official Sponsorship Tiers (#D19149) */
+/* 6. Venue AK BLOCK (#0B0D0F) -> 08 Official Sponsorship Tiers (#14171A) */
 export function GoldAllianceRibbon() {
   return (
     <div
-      className="relative overflow-hidden border-y border-amber-400/20 bg-gradient-to-r from-[#E2A35B] via-[#D19149] to-[#E2A35B] py-3 [.theme-light_&]:from-[#E5E0D3] [.theme-light_&]:via-[#EFE8D5] [.theme-light_&]:to-[#E5E0D3]"
+      className="relative overflow-hidden border-y border-amber-400/20 bg-gradient-to-r from-[#0B0D0F] via-[#191610] to-[#0B0D0F] py-3 [.theme-light_&]:from-[#E5E0D3] [.theme-light_&]:via-[#EFE8D5] [.theme-light_&]:to-[#E5E0D3]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 font-mono-tech text-[10px] tracking-[0.24em] sm:px-6">
@@ -249,10 +249,10 @@ export function GoldAllianceRibbon() {
   );
 }
 
-/* 7. 08 Official Sponsorship Tiers (#D19149) -> 09 Leadership (#F5F3EC) */
+/* 7. 08 Official Sponsorship Tiers (#14171A) -> 09 Leadership (#F5F3EC) */
 export function DiagonalSlantCut() {
   return (
-    <div className="relative overflow-hidden bg-[#D19149] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
+    <div className="relative overflow-hidden bg-[#14171A] [.theme-light_&]:bg-[#DFDAD0]" aria-hidden="true">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 pb-1 pt-2 font-mono-tech text-[10px] tracking-[0.22em] text-[#A6ABB1] sm:px-6">
         <span>KEC // CSE (AI &amp; ML)</span>
         <span className="hidden sm:inline text-[#C6FF45]">ORGANIZING CORE ↓</span>
@@ -270,7 +270,7 @@ export function DiagonalSlantCut() {
 export function TerminalCommandSeam() {
   return (
     <div
-      className="relative overflow-hidden border-t border-[#0B0D0F]/10 bg-[#E2A35B] py-3.5 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
+      className="relative overflow-hidden border-t border-[#0B0D0F]/10 bg-[#0B0D0F] py-3.5 text-[#F5F3EC] [.theme-light_&]:bg-[#DFDAD0] [.theme-light_&]:text-[#0B0D0F]"
       aria-hidden="true"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 font-mono-tech text-[11px] sm:px-6">

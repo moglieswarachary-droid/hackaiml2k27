@@ -5,7 +5,7 @@ export const AK_BLOCK_MAPS_URL =
 
 export function VenueSection() {
   return (
-    <section className="border-b border-white/10 bg-[#E2A35B] py-20 text-[#F5F3EC]">
+    <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC]">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-6">
           <div className="font-mono-tech text-[11px] font-bold uppercase tracking-[0.2em] text-[#C6FF45]">

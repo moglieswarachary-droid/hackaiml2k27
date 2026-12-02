@@ -10,7 +10,7 @@ export function Footer() {
   const { config } = useEvent();
 
   return (
-    <footer className="border-t border-white/10 bg-[#E2A35B] text-[#A6ABB1]">
+    <footer className="border-t border-white/10 bg-[#0B0D0F] text-[#A6ABB1]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
