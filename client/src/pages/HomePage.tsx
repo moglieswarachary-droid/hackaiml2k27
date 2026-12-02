@@ -14,6 +14,10 @@ import {
 } from 'lucide-react';
 import { Countdown } from '../components/Countdown';
 import { HeroCountdown3D } from '../components/HeroCountdown3D';
+import {
+  ConferenceMarquee,
+  IvoryToObsidianTransition,
+} from '../components/SectionTransitions';
 import { SponsorItem, SponsorShowcase } from '../components/SponsorShowcase';
 import { VenueSection } from '../components/VenueSection';
 import { useEvent } from '../context/EventContext';
@@ -203,6 +207,9 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* TOP SEAM: KINETIC CONFERENCE TICKER */}
+      <ConferenceMarquee />
+
       {/* SECTION 2: EVENT OVERVIEW (#F5F3EC WARM WHITE — OVERSIZED EDITORIAL STATS) */}
       <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] zo-grid-ivory sm:py-24">
         <motion.div
@@ -247,6 +254,9 @@ export function HomePage() {
           </div>
         </motion.div>
       </section>
+
+      {/* BOTTOM SEAM: ARCHITECTURAL STEPPED TRANSITION */}
+      <IvoryToObsidianTransition />
 
       {/* SECTION 3: WHY PARTICIPATE (#0B0D0F — ASYMMETRIC SPLIT LIST, NO CARDS) */}
       <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
