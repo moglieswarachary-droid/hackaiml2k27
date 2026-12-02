@@ -233,17 +233,58 @@ export function CampusRadarTransition() {
 export function GoldAllianceRibbon() {
   return (
     <div
-      className="relative overflow-hidden border-y border-amber-400/20 bg-gradient-to-r from-[#0B0D0F] via-[#191610] to-[#0B0D0F] py-3 [.theme-light_&]:from-[#E5E0D3] [.theme-light_&]:via-[#EFE8D5] [.theme-light_&]:to-[#E5E0D3]"
+      className="relative overflow-hidden bg-[#0B0D0F] pt-3 [.theme-light_&]:bg-[#DFDAD0]"
       aria-hidden="true"
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 font-mono-tech text-[10px] tracking-[0.24em] sm:px-6">
-        <span className="text-amber-300/85 [.theme-light_&]:text-amber-700">
-          ◆ ECOSYSTEM ALLIANCE
-        </span>
-        <div className="mx-4 hidden h-px flex-1 bg-gradient-to-r from-transparent via-amber-400/50 to-transparent sm:block" />
-        <span className="text-[#C6FF45] [.theme-light_&]:text-[#0B0D0F]">
-          TIERS 01 — 04
-        </span>
+      {/* Dual-Orbit Horizon & Shimmering Crown Divider */}
+      <div className="relative h-14 w-full sm:h-16">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none" className="block h-full w-full">
+          <defs>
+            <linearGradient id="goldOrbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#FBBF24" stopOpacity="0.1" />
+              <stop offset="35%" stopColor="#FBBF24" stopOpacity="0.85" />
+              <stop offset="50%" stopColor="#C6FF45" stopOpacity="0.95" />
+              <stop offset="65%" stopColor="#FBBF24" stopOpacity="0.85" />
+              <stop offset="100%" stopColor="#FBBF24" stopOpacity="0.1" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M0,64 L0,46 Q720,4 1440,46 L1440,64 Z"
+            className="fill-[#14171A] [.theme-light_&]:fill-[#EAE6DC]"
+          />
+          <path
+            d="M0,46 Q720,4 1440,46"
+            fill="none"
+            stroke="url(#goldOrbitGrad)"
+            strokeWidth="2"
+          />
+          <path
+            d="M0,54 Q720,16 1440,54"
+            fill="none"
+            stroke="#FBBF24"
+            strokeOpacity="0.28"
+            strokeWidth="1"
+            strokeDasharray="4 6"
+          />
+          <circle cx="360" cy="31" r="2.5" fill="#FBBF24" />
+          <circle cx="1080" cy="31" r="2.5" fill="#FBBF24" />
+        </svg>
+
+        {/* Animated orbital shimmer pulse */}
+        <motion.div
+          className="pointer-events-none absolute top-[22px] h-[3px] w-28 rounded-full bg-gradient-to-r from-transparent via-amber-300 to-transparent"
+          animate={{ x: ['-15%', '115%'] }}
+          transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
+        />
+
+        {/* Centered floating glass badge */}
+        <div className="pointer-events-none absolute inset-x-0 top-1.5 flex justify-center px-4">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-amber-400/35 bg-[#14171A]/90 px-4 py-1 font-mono-tech text-[10px] tracking-[0.22em] text-amber-300 shadow-[0_0_24px_rgba(251,191,36,0.16)] backdrop-blur-md [.theme-light_&]:border-amber-600/35 [.theme-light_&]:bg-[#F5F3EC]/95 [.theme-light_&]:text-amber-800">
+            <span className="h-1.5 w-1.5 rotate-45 bg-[#C6FF45] [.theme-light_&]:bg-amber-600" />
+            <span>ECOSYSTEM PARTNERS • 04 TIERS</span>
+            <span className="h-1.5 w-1.5 rotate-45 bg-[#C6FF45] [.theme-light_&]:bg-amber-600" />
+          </div>
+        </div>
       </div>
     </div>
   );
