@@ -5,7 +5,7 @@ export const AK_BLOCK_MAPS_URL =
 
 export function VenueSection() {
   return (
-    <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+    <section className="border-b border-white/10 bg-[#240916] py-20 text-[#F5F3EC]">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-6">
           <div className="font-mono-tech text-[11px] font-bold uppercase tracking-[0.2em] text-[#C6FF45]">
@@ -59,7 +59,7 @@ export function VenueSection() {
             </div>
 
             {/* Architectural Vector Blueprint Schematic */}
-            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#14171A] p-4 zo-grid-dark">
+            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#330D20] p-4 zo-grid-dark">
               <svg
                 viewBox="0 0 420 150"
                 className="h-36 w-full"

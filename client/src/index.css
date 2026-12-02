@@ -2,10 +2,10 @@
 
 @layer base {
   :root {
-    --zo-dark: #0B0D0F;
-    --zo-dark-2: #14171A;
+    --zo-dark: #240916;
+    --zo-dark-2: #330D20;
     --zo-warm-white: #F5F3EC;
-    --zo-graphite: #292D32;
+    --zo-graphite: #4A1830;
     --zo-lime: #C6FF45;
     --zo-silver: #A6ABB1;
     --zo-cobalt: #596BFF;
@@ -14,14 +14,14 @@
   html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: #0B0D0F;
+    background-color: #240916;
     color: #F5F3EC;
     overflow-x: hidden;
   }
 
   body {
     overflow-x: hidden;
-    background-color: #0B0D0F;
+    background-color: #240916;
     letter-spacing: -0.01em;
   }
 
@@ -51,22 +51,22 @@
 
 /* Selective, architectural frosted glass */
 .glass-frosted {
-  background: rgba(20, 23, 26, 0.68);
-  backdrop-filter: blur(20px) saturate(125%);
-  -webkit-backdrop-filter: blur(20px) saturate(125%);
-  border: 1px solid rgba(245, 243, 236, 0.1);
-  box-shadow: inset 0 1px 0 rgba(245, 243, 236, 0.06);
+  background: rgba(42, 10, 26, 0.72);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid rgba(245, 243, 236, 0.14);
+  box-shadow: inset 0 1px 0 rgba(245, 243, 236, 0.08);
   transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
 }
 
 .glass-frosted:hover {
-  border-color: rgba(245, 243, 236, 0.22);
+  border-color: rgba(245, 243, 236, 0.24);
 }
 
 .glass-elevated {
-  background: #14171A;
-  border: 1px solid #292D32;
-  box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.8);
+  background: #330D20;
+  border: 1px solid #4A1830;
+  box-shadow: 0 24px 48px -28px rgba(18, 4, 11, 0.85);
   transition: border-color 0.25s ease, transform 0.25s ease;
 }
 
@@ -87,8 +87,8 @@
 }
 
 .lab-card-dark {
-  background: #14171A;
-  border: 1px solid #292D32;
+  background: #330D20;
+  border: 1px solid #4A1830;
 }
 
 .lab-card-ivory {
@@ -104,17 +104,19 @@ html.theme-light body {
   color: #0B0D0F !important;
 }
 
-html.theme-light .bg-\[\#0B0D0F\],
-html.theme-light .bg-\[\#080A0C\],
-html.theme-light .bg-\[\#14171A\] {
+html.theme-light .bg-\[\#240916\],
+html.theme-light .bg-\[\#1C0611\],
+html.theme-light .bg-\[\#330D20\],
+html.theme-light .bg-\[\#2B0A1A\] {
   background-color: #F5F3EC !important;
   color: #0B0D0F !important;
 }
 
-html.theme-light .bg-\[\#0B0D0F\]\/75,
-html.theme-light .bg-\[\#0B0D0F\]\/85,
-html.theme-light .bg-\[\#0B0D0F\]\/95,
-html.theme-light .bg-\[\#14171A\]\/50 {
+html.theme-light .bg-\[\#240916\]\/75,
+html.theme-light .bg-\[\#240916\]\/85,
+html.theme-light .bg-\[\#240916\]\/95,
+html.theme-light .bg-\[\#330D20\]\/50,
+html.theme-light .bg-\[\#330D20\]\/90 {
   background-color: rgba(245, 243, 236, 0.9) !important;
   color: #0B0D0F !important;
 }

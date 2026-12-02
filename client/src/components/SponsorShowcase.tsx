@@ -15,7 +15,7 @@ const TIER_CONFIG = [
     aliases: ['GOLD PARTNERS', 'GOLD', 'TITLE', 'PLATINUM'],
     accent: '#D4AF37',
     topRule: 'border-t-2 border-t-[#D4AF37]',
-    surface: 'bg-[#0B0D0F] border border-white/10',
+    surface: 'bg-[#240916] border border-white/10',
     badgeBg: 'text-[#F4D06F]',
     gridCols: 'grid-cols-1 sm:grid-cols-2',
     boxHeight: 'h-24 w-24',
@@ -27,7 +27,7 @@ const TIER_CONFIG = [
     aliases: ['SILVER PARTNERS', 'SILVER'],
     accent: '#C0C7D1',
     topRule: 'border-t-2 border-t-[#C0C7D1]',
-    surface: 'bg-[#0B0D0F]/70 border border-white/10',
+    surface: 'bg-[#240916]/70 border border-white/10',
     badgeBg: 'text-[#E2E8F0]',
     gridCols: 'grid-cols-1 sm:grid-cols-3',
     boxHeight: 'h-20 w-20',
@@ -87,7 +87,7 @@ export function SponsorShowcase({ sponsors }: { sponsors: SponsorItem[] }) {
                       className={`flex flex-col items-center justify-between rounded-2xl text-center transition-colors hover:border-white/25 ${tier.surface} ${tier.topRule} ${tier.padding}`}
                     >
                       <div
-                        className={`flex ${tier.boxHeight} items-center justify-center overflow-hidden rounded-2xl border border-white/12 bg-[#14171A] p-2.5`}
+                        className={`flex ${tier.boxHeight} items-center justify-center overflow-hidden rounded-2xl border border-white/12 bg-[#330D20] p-2.5`}
                       >
                         {s.logoUrl ? (
                           <img
@@ -125,7 +125,7 @@ export function SponsorShowcase({ sponsors }: { sponsors: SponsorItem[] }) {
                       className={`flex flex-col items-center justify-center rounded-2xl text-center transition-colors hover:border-white/25 ${tier.surface} ${tier.topRule} ${tier.padding}`}
                     >
                       <div
-                        className={`flex ${tier.boxHeight} items-center justify-center rounded-2xl border border-dashed border-white/18 bg-[#14171A]/70`}
+                        className={`flex ${tier.boxHeight} items-center justify-center rounded-2xl border border-dashed border-white/18 bg-[#330D20]/70`}
                       >
                         <span
                           className="font-display text-2xl font-semibold"

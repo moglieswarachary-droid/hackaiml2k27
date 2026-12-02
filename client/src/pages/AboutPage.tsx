@@ -6,7 +6,7 @@ export function AboutPage() {
   return (
     <div className="w-full">
       {/* Dark Editorial Intro */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+      <section className="border-b border-white/10 bg-[#240916] py-20 text-[#F5F3EC]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
             ZERO-ONE // BEYOND THE BINARY.
@@ -81,7 +81,7 @@ export function AboutPage() {
       </section>
 
       {/* Hairline-Divided 5 Key Event Benefits */}
-      <section className="bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+      <section className="bg-[#240916] py-20 text-[#F5F3EC]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
             Why Participate

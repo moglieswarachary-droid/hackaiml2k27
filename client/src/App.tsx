@@ -118,7 +118,7 @@ function AdminGate({ children }: { children: React.ReactNode }) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@kec-hackathon.local"
-                className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+                className="w-full rounded-xl border border-white/12 bg-[#240916] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
               />
             </div>
             <div>
@@ -131,7 +131,7 @@ function AdminGate({ children }: { children: React.ReactNode }) {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+                className="w-full rounded-xl border border-white/12 bg-[#240916] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
               />
             </div>
             <button
@@ -176,7 +176,7 @@ export function App() {
         <AuthProvider>
           <EventProvider>
           <GlobalShortcuts />
-          <div className="flex min-h-screen flex-col bg-[#0B0D0F] text-[#F5F3EC]">
+          <div className="flex min-h-screen flex-col bg-[#240916] text-[#F5F3EC]">
             <Navbar />
             <main className="flex-1">
               <Suspense fallback={<PageSkeleton />}>
