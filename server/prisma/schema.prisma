@@ -1,0 +1,543 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RoleType {
+  PARTICIPANT
+  SUPER_ADMIN
+  EVENT_ADMIN
+  REGISTRATION_MANAGER
+  ID_CARD_MANAGER
+  JUDGE
+  CHECK_IN_STAFF
+}
+
+enum RegistrationType {
+  INDIVIDUAL
+  TEAM
+}
+
+enum RegistrationStatus {
+  PENDING_VERIFICATION
+  PENDING_APPROVAL
+  APPROVED
+  REJECTED
+  WAITLISTED
+}
+
+enum PaymentStatus {
+  NOT_REQUIRED
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+}
+
+enum TeamRole {
+  LEADER
+  MEMBER
+}
+
+enum IDCardStatus {
+  ACTIVE
+  REVOKED
+  REISSUED
+}
+
+enum SubmissionStatus {
+  DRAFT
+  SUBMITTED
+  UNDER_REVIEW
+  SHORTLISTED
+  WINNER
+}
+
+enum DifficultyLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+  RESEARCH
+}
+
+model EventConfig {
+  id                     String    @id @default("default")
+  hackathonName          String    @default("[OFFICIAL HACKATHON NAME]")
+  edition                String    @default("[EDITION]")
+  tagline                String    @default("NEURAL FRONTIER — WHERE IDEAS BECOME INTELLIGENCE.")
+  idPrefix               String    @default("KEC26")
+  institutionName        String    @default("Kuppam Engineering College")
+  departmentName         String    @default("Computer Science and Engineering (Artificial Intelligence & Machine Learning)")
+  venue                  String    @default("Kuppam Engineering College, Kuppam, Andhra Pradesh, India")
+  eventStartDate         DateTime?
+  eventEndDate           DateTime?
+  registrationOpenDate   DateTime?
+  registrationCloseDate  DateTime?
+  submissionDeadline     DateTime?
+  minTeamSize            Int       @default(2)
+  maxTeamSize            Int       @default(4)
+  registrationFeeEnabled Boolean   @default(false)
+  registrationFeeAmount  Int       @default(0)
+  currency               String    @default("INR")
+  officialEmail          String    @default("[OFFICIAL_EMAIL]")
+  emergencyContact       String    @default("[EMERGENCY_CONTACT]")
+  websiteUrl             String    @default("[WEBSITE_URL]")
+  prizesJson             Json?
+  judgingCriteriaJson    Json?
+  winnersPublished       Boolean   @default(false)
+  updatedAt              DateTime  @updatedAt
+}
+
+model IDSequence {
+  key   String @id
+  value Int    @default(0)
+}
+
+model User {
+  id                  String    @id @default(cuid())
+  email               String    @unique
+  passwordHash        String
+  fullName            String
+  emailVerified       Boolean   @default(false)
+  emailVerifyToken    String?   @unique
+  emailVerifyExpires  DateTime?
+  passwordResetToken  String?   @unique
+  passwordResetExpiry DateTime?
+  isActive            Boolean   @default(true)
+  createdAt           DateTime  @updatedAt
+  updatedAt           DateTime  @updatedAt
+
+  adminRoles          AdminRole[]
+  participant         Participant?
+  judgeProfile        Judge?
+  auditLogs           AuditLog[]   @relation("ActorLogs")
+  checkInsPerformed   CheckIn[]    @relation("StaffCheckIns")
+
+  @@index([email])
+}
+
+model AdminRole {
+  id        String   @id @default(cuid())
+  userId    String
+  role      RoleType
+  grantedBy String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, role])
+  @@index([role])
+}
+
+model Participant {
+  id            String   @id @default(cuid())
+  userId        String   @unique
+  fullName      String
+  email         String   @unique
+  mobile        String
+  collegeName   String
+  department    String
+  academicYear  String
+  city          String
+  state         String
+  photoUrl      String?
+  githubUrl     String?
+  bio           String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  user          User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  participantId ParticipantID?
+  registrations Registration[]
+  teamMembers   TeamMember[]
+  ledTeams      Team[]               @relation("TeamLeader")
+  idCards       IDCard[]
+  checkIns      CheckIn[]
+  certificates  Certificate[]
+
+  @@index([collegeName])
+  @@index([email])
+}
+
+model ParticipantID {
+  id            String   @id @default(cuid())
+  code          String   @unique // e.g. KEC26-P-000001
+  participantId String   @unique
+  issuedAt      DateTime @default(now())
+
+  participant Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+
+  @@index([code])
+}
+
+model Team {
+  id            String   @id @default(cuid())
+  name          String   @unique
+  leaderId      String
+  trackId       String?
+  collegeName   String
+  inviteCode    String   @unique
+  maxSize       Int      @default(4)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  leader        Participant        @relation("TeamLeader", fields: [leaderId], references: [id])
+  track         Track?             @relation(fields: [trackId], references: [id])
+  teamId        TeamID?
+  members       TeamMember[]
+  registrations Registration[]
+  submissions   ProjectSubmission[]
+  idCards       IDCard[]
+  checkIns      CheckIn[]
+  certificates  Certificate[]
+  judgeAssigns  JudgeAssignment[]
+
+  @@index([inviteCode])
+}
+
+model TeamID {
+  id       String   @id @default(cuid())
+  code     String   @unique // e.g. KEC26-T-000001
+  teamId   String   @unique
+  issuedAt DateTime @default(now())
+
+  team Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  @@index([code])
+}
+
+model TeamMember {
+  id            String   @id @default(cuid())
+  teamId        String
+  participantId String
+  role          TeamRole @default(MEMBER)
+  verified      Boolean  @default(true)
+  joinedAt      DateTime @default(now())
+
+  team        Team        @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  participant Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, participantId])
+}
+
+model Registration {
+  id               String             @id @default(cuid())
+  registrationCode String             @unique // e.g. KEC26-R-000001
+  type             RegistrationType
+  status           RegistrationStatus @default(PENDING_VERIFICATION)
+  participantId    String
+  teamId           String?
+  trackId          String?
+  reviewedBy       String?
+  reviewedAt       DateTime?
+  rejectionReason  String?
+  createdAt        DateTime           @default(now())
+  updatedAt        DateTime           @updatedAt
+
+  participant Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  team        Team?       @relation(fields: [teamId], references: [id], onDelete: SetNull)
+  track       Track?      @relation(fields: [trackId], references: [id], onDelete: SetNull)
+  payment     Payment?
+
+  @@index([status])
+  @@index([registrationCode])
+}
+
+model IDCard {
+  id            String       @id @default(cuid())
+  cardNumber    String       @unique
+  isTeamPass    Boolean      @default(false)
+  participantId String?
+  teamId        String?
+  status        IDCardStatus @default(ACTIVE)
+  revokedReason String?
+  issuedAt      DateTime     @default(now())
+  reissuedFrom  String?
+  updatedAt     DateTime     @updatedAt
+
+  participant       Participant?         @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  team              Team?                @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  verificationToken QRVerificationToken?
+
+  @@index([status])
+  @@index([participantId])
+  @@index([teamId])
+}
+
+model QRVerificationToken {
+  id          String   @id @default(cuid())
+  token       String   @unique
+  signature   String
+  idCardId    String   @unique
+  isRevoked   Boolean  @default(false)
+  expiresAt   DateTime?
+  createdAt   DateTime @default(now())
+
+  idCard IDCard @relation(fields: [idCardId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+}
+
+model CheckIn {
+  id            String   @id @default(cuid())
+  participantId String
+  teamId        String?
+  checkedInById String
+  method        String   @default("QR_SCAN") // QR_SCAN | MANUAL_ID
+  notes         String?
+  checkedInAt   DateTime @default(now())
+
+  participant Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  team        Team?       @relation(fields: [teamId], references: [id], onDelete: SetNull)
+  checkedInBy User        @relation("StaffCheckIns", fields: [checkedInById], references: [id])
+
+  @@unique([participantId]) // Prevents duplicate check-ins
+  @@index([checkedInAt])
+}
+
+model Track {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String   @unique
+  shortDesc   String
+  description String
+  icon        String   @default("Cpu")
+  accentColor String   @default("#8B5CF6")
+  orderIndex  Int      @default(0)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  problems      ProblemStatement[]
+  teams         Team[]
+  registrations Registration[]
+  submissions   ProjectSubmission[]
+}
+
+model ProblemStatement {
+  id                 String          @id @default(cuid())
+  code               String          @unique // e.g. PS-AI-01
+  title              String
+  trackId            String
+  description        String
+  requirements       String
+  expectedOutcomes   String
+  submissionReqs     String?
+  difficulty         DifficultyLevel @default(INTERMEDIATE)
+  documentUrl        String?
+  isPublished        Boolean         @default(true)
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @updatedAt
+
+  track       Track               @relation(fields: [trackId], references: [id], onDelete: Cascade)
+  submissions ProjectSubmission[]
+
+  @@index([trackId])
+  @@index([isPublished])
+}
+
+model ProjectSubmission {
+  id                 String           @id @default(cuid())
+  teamId             String
+  trackId            String
+  problemStatementId String?
+  title              String
+  abstract           String
+  solutionDesc       String
+  technologies       String[]
+  githubUrl          String
+  liveDemoUrl        String?
+  videoUrl           String?
+  presentationUrl    String?
+  supportingFiles    String[]
+  status             SubmissionStatus @default(DRAFT)
+  submittedAt        DateTime?
+  adminNotes         String?
+  createdAt          DateTime         @default(now())
+  updatedAt          DateTime         @updatedAt
+
+  team             Team              @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  track            Track             @relation(fields: [trackId], references: [id])
+  problemStatement ProblemStatement? @relation(fields: [problemStatementId], references: [id], onDelete: SetNull)
+  evaluations      Evaluation[]
+
+  @@unique([teamId])
+  @@index([status])
+  @@index([trackId])
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  registrationId String        @unique
+  amount         Int           @default(0)
+  currency       String        @default("INR")
+  status         PaymentStatus @default(NOT_REQUIRED)
+  providerRef    String?
+  paidAt         DateTime?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  registration Registration @relation(fields: [registrationId], references: [id], onDelete: Cascade)
+}
+
+model Sponsor {
+  id          String   @id @default(cuid())
+  name        String
+  category    String   // Title | Platinum | Gold | Silver | Community
+  logoUrl     String?
+  description String?
+  websiteUrl  String?
+  orderIndex  Int      @default(0)
+  isPublished Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Coordinator {
+  id          String   @id @default(cuid())
+  name        String
+  role        String   // Principal | HOD | Faculty Coordinator | Event Coordinator | Technical Team | Student Organizer | Mentor | Judge
+  department  String?
+  designation String?
+  photoUrl    String?
+  email       String?
+  linkedinUrl String?
+  orderIndex  Int      @default(0)
+  isPublished Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Announcement {
+  id          String   @id @default(cuid())
+  title       String
+  content     String
+  priority    String   @default("NORMAL") // NORMAL | IMPORTANT | URGENT
+  audience    String   @default("ALL")    // ALL | PARTICIPANTS | JUDGES
+  isPublished Boolean  @default(true)
+  publishedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model EventSchedule {
+  id          String   @id @default(cuid())
+  title       String
+  phase       String   // Registration | Shortlisting | Inauguration | Hacking | Mentoring | Review | Evaluation | Finale | Valedictory
+  description String?
+  startTime   DateTime
+  endTime     DateTime?
+  venue       String?
+  orderIndex  Int      @default(0)
+  isPublished Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model FAQ {
+  id          String   @id @default(cuid())
+  question    String
+  answer      String
+  category    String   @default("General")
+  orderIndex  Int      @default(0)
+  isPublished Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Judge {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  fullName     String
+  organization String
+  designation  String
+  expertise    String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user        User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  assignments JudgeAssignment[]
+  evaluations Evaluation[]
+}
+
+model JudgeAssignment {
+  id         String   @id @default(cuid())
+  judgeId    String
+  teamId     String
+  assignedAt DateTime @default(now())
+
+  judge Judge @relation(fields: [judgeId], references: [id], onDelete: Cascade)
+  team  Team  @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  @@unique([judgeId, teamId])
+}
+
+model Evaluation {
+  id                 String   @id @default(cuid())
+  judgeId            String
+  submissionId       String
+  innovationScore    Float    @default(0)
+  technicalScore     Float    @default(0)
+  relevanceScore     Float    @default(0)
+  creativityScore    Float    @default(0)
+  impactScore        Float    @default(0)
+  presentationScore  Float    @default(0)
+  totalScore         Float    @default(0)
+  feedback           String?
+  isFinalized        Boolean  @default(false)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  judge      Judge             @relation(fields: [judgeId], references: [id], onDelete: Cascade)
+  submission ProjectSubmission @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+
+  @@unique([judgeId, submissionId])
+  @@index([submissionId])
+}
+
+model Certificate {
+  id              String   @id @default(cuid())
+  certificateCode String   @unique
+  participantId   String?
+  teamId          String?
+  type            String   // PARTICIPATION | WINNER | RUNNER_UP | SPECIAL_AWARD | MENTOR
+  title           String
+  isPublished     Boolean  @default(false)
+  issuedAt        DateTime @default(now())
+
+  participant Participant? @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  team        Team?        @relation(fields: [teamId], references: [id], onDelete: Cascade)
+}
+
+model ContactEnquiry {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String
+  message   String
+  status    String   @default("NEW") // NEW | IN_PROGRESS | RESOLVED
+  replyNote String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  action     String
+  entityType String
+  entityId   String?
+  details    Json?
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  actor User? @relation("ActorLogs", fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}

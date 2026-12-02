@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+
+# Environment & secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Local database & runtime uploads
+server/.pgdata/
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
