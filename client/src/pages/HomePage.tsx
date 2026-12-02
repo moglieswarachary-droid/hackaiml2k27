@@ -15,8 +15,16 @@ import {
 import { Countdown } from '../components/Countdown';
 import { HeroCountdown3D } from '../components/HeroCountdown3D';
 import {
+  BarcodeScannerSeam,
+  CampusRadarTransition,
   ConferenceMarquee,
+  CyberCircuitBridge,
+  DiagonalSlantCut,
+  GoldAllianceRibbon,
   IvoryToObsidianTransition,
+  PrismChevronDivider,
+  TerminalCommandSeam,
+  WaveHorizonTransition,
 } from '../components/SectionTransitions';
 import { SponsorItem, SponsorShowcase } from '../components/SponsorShowcase';
 import { VenueSection } from '../components/VenueSection';
@@ -324,6 +332,8 @@ export function HomePage() {
         </div>
       </section>
 
+      <CyberCircuitBridge />
+
       {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#14171A) */}
       <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -380,6 +390,8 @@ export function HomePage() {
         </div>
       </section>
 
+      <WaveHorizonTransition />
+
       {/* SECTION 6: TIMELINE (#F5F3EC WARM WHITE — HORIZONTAL RAIL ON DESKTOP) */}
       <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -417,6 +429,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <PrismChevronDivider />
 
       {/* SECTION 7: PRIZE POOL (#0B0D0F — EDITORIAL AWARD ROWS) */}
       <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
@@ -462,6 +476,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <BarcodeScannerSeam />
 
       {/* SECTION 8: DIGITAL IDENTITY (#F5F3EC WARM WHITE) */}
       <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] sm:py-24">
@@ -519,8 +535,12 @@ export function HomePage() {
         </div>
       </section>
 
+      <CampusRadarTransition />
+
       {/* SECTION 9: VENUE — AK BLOCK */}
       <VenueSection />
+
+      <GoldAllianceRibbon />
 
       {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#14171A) */}
       <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
@@ -543,6 +563,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <DiagonalSlantCut />
 
       {/* SECTION 11: ORGANIZING COMMITTEE (#F5F3EC WARM WHITE) */}
       <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F]">
@@ -594,6 +616,8 @@ export function HomePage() {
           )}
         </div>
       </section>
+
+      <TerminalCommandSeam />
 
       {/* SECTION 12: FAQ (#0B0D0F — MINIMAL HAIRLINE ACCORDION) */}
       <section className="bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
