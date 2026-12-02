@@ -87,7 +87,7 @@ export function SponsorShowcase({ sponsors }: { sponsors: SponsorItem[] }) {
                       className={`flex flex-col items-center justify-between rounded-2xl text-center transition-colors hover:border-white/25 ${tier.surface} ${tier.topRule} ${tier.padding}`}
                     >
                       <div
-                        className={`flex ${tier.boxHeight} items-center justify-center overflow-hidden rounded-2xl border border-white/12 bg-[#D19149] p-2.5`}
+                        className={`flex ${tier.boxHeight} items-center justify-center overflow-hidden rounded-2xl border border-white/12 bg-[#14171A] p-2.5`}
                       >
                         {s.logoUrl ? (
                           <img
@@ -125,7 +125,7 @@ export function SponsorShowcase({ sponsors }: { sponsors: SponsorItem[] }) {
                       className={`flex flex-col items-center justify-center rounded-2xl text-center transition-colors hover:border-white/25 ${tier.surface} ${tier.topRule} ${tier.padding}`}
                     >
                       <div
-                        className={`flex ${tier.boxHeight} items-center justify-center rounded-2xl border border-dashed border-white/18 bg-[#D19149]/70`}
+                        className={`flex ${tier.boxHeight} items-center justify-center rounded-2xl border border-dashed border-white/18 bg-[#14171A]/70`}
                       >
                         <span
                           className="font-display text-2xl font-semibold"

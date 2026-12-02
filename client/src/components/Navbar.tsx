@@ -37,7 +37,7 @@ export function Navbar() {
         className={`mx-auto flex max-w-7xl items-center justify-between gap-4 rounded-2xl px-5 py-3.5 transition-all duration-300 sm:px-7 ${
           scrolled
             ? 'border border-white/12 bg-[#0B0D0F]/85 backdrop-blur-xl shadow-[0_16px_40px_-18px_rgba(0,0,0,0.85)]'
-            : 'border border-white/8 bg-[#D19149]/50 backdrop-blur-md'
+            : 'border border-white/8 bg-[#14171A]/50 backdrop-blur-md'
         }`}
       >
         <Link to="/" aria-label="ZERO-ONE Hackathon Home" className="shrink-0">

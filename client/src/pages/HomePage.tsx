@@ -334,8 +334,8 @@ export function HomePage() {
 
       <CyberCircuitBridge />
 
-      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#D19149) */}
-      <section className="border-b border-white/10 bg-[#D19149] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#14171A) */}
+      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
             04 / Official Challenges
@@ -542,8 +542,8 @@ export function HomePage() {
 
       <GoldAllianceRibbon />
 
-      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#D19149) */}
-      <section className="border-b border-white/10 bg-[#D19149] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#14171A) */}
+      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>

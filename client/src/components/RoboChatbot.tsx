@@ -39,7 +39,7 @@ function RoboSvgIcon({ size = 28 }: { size?: number }) {
         width="28"
         height="22"
         rx="7.5"
-        fill="#D19149"
+        fill="#14171A"
         stroke="#F5F3EC"
         strokeOpacity="0.32"
         strokeWidth="1.5"
@@ -174,7 +174,7 @@ export function RoboChatbot() {
               className="mb-3 flex h-[480px] w-[calc(100vw-24px)] max-w-[376px] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#0B0D0F]/95 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
             >
               {/* Clean Header */}
-              <div className="flex items-center justify-between border-b border-white/10 bg-[#D19149] px-4 py-3">
+              <div className="flex items-center justify-between border-b border-white/10 bg-[#14171A] px-4 py-3">
                 <div className="flex items-center gap-2.5">
                   <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#0B0D0F]">
                     <RoboSvgIcon size={22} />
@@ -250,7 +250,7 @@ export function RoboChatbot() {
                       className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
                         m.sender === 'user'
                           ? 'bg-[#596BFF] text-white'
-                          : 'border border-white/10 bg-[#D19149] text-[#F5F3EC]'
+                          : 'border border-white/10 bg-[#14171A] text-[#F5F3EC]'
                       }`}
                     >
                       <p>{m.text}</p>
@@ -289,7 +289,7 @@ export function RoboChatbot() {
                 ))}
                 {loading && (
                   <div className="flex items-start">
-                    <div className="rounded-2xl border border-white/10 bg-[#D19149] px-3.5 py-2 font-mono-tech text-[11px] text-[#A6ABB1]">
+                    <div className="rounded-2xl border border-white/10 bg-[#14171A] px-3.5 py-2 font-mono-tech text-[11px] text-[#A6ABB1]">
                       Thinking...
                     </div>
                   </div>
@@ -298,7 +298,7 @@ export function RoboChatbot() {
               </div>
 
               {/* Clean Wrapped Quick Topics (No Ugly Horizontal Scrollbar) */}
-              <div className="flex flex-wrap gap-1.5 border-t border-white/8 bg-[#D19149]/60 px-3 py-2.5">
+              <div className="flex flex-wrap gap-1.5 border-t border-white/8 bg-[#14171A]/60 px-3 py-2.5">
                 {QUICK_TOPICS[lang].map((t) => (
                   <button
                     key={t.intent}
@@ -346,7 +346,7 @@ export function RoboChatbot() {
           whileTap={{ scale: 0.94 }}
           aria-label="Open ZERO-ONE Robo Guide"
           title="ZERO-ONE Robo Guide — Drag to move • Click to open"
-          className="group relative flex h-14 w-14 items-center justify-center rounded-full border border-white/18 bg-[#D19149]/90 shadow-[0_14px_36px_-8px_rgba(0,0,0,0.85)] backdrop-blur-xl transition-colors hover:border-[#C6FF45] cursor-grab active:cursor-grabbing"
+          className="group relative flex h-14 w-14 items-center justify-center rounded-full border border-white/18 bg-[#14171A]/90 shadow-[0_14px_36px_-8px_rgba(0,0,0,0.85)] backdrop-blur-xl transition-colors hover:border-[#C6FF45] cursor-grab active:cursor-grabbing"
         >
           <motion.div
             animate={open ? { y: 0 } : { y: [0, -3, 0] }}

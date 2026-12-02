@@ -279,7 +279,7 @@ export function FaqPage() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search questions..."
-          className="w-full rounded-xl border border-white/12 bg-[#D19149] py-2.5 pl-10 pr-4 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+          className="w-full rounded-xl border border-white/12 bg-[#14171A] py-2.5 pl-10 pr-4 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
         />
       </div>
       <div className="mt-8 divide-y divide-white/10 border-y border-white/10">

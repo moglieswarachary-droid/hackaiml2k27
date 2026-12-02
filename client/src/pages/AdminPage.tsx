@@ -408,7 +408,7 @@ export function AdminPage() {
               value={searchQ}
               onChange={(e) => setSearchQ(e.target.value)}
               placeholder="Search ID, name, email, team..."
-              className="w-full rounded-xl border border-white/12 bg-[#D19149] py-2 pl-9 pr-3 text-xs text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+              className="w-full rounded-xl border border-white/12 bg-[#14171A] py-2 pl-9 pr-3 text-xs text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
             />
           </div>
         </div>

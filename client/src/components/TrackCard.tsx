@@ -79,7 +79,7 @@ export function TrackCard({
             <div
               className={`flex h-9 w-9 items-center justify-center rounded-xl transition-colors ${
                 isDarkCard
-                  ? 'bg-[#D19149] text-[#F5F3EC] group-hover:text-[#C6FF45]'
+                  ? 'bg-[#14171A] text-[#F5F3EC] group-hover:text-[#C6FF45]'
                   : isCobalt
                   ? 'bg-[#596BFF]/10 text-[#596BFF]'
                   : 'bg-[#F5F3EC] text-[#0B0D0F]'

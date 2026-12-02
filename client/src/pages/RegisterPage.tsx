@@ -198,7 +198,7 @@ export function RegisterPage() {
               <span className="font-mono-tech text-[#596BFF]">{confirmation.teamInviteCode}</span>
             </p>
           )}
-          <div className="mt-4 rounded-xl border border-white/10 bg-[#D19149] p-3 text-xs text-[#A6ABB1]">
+          <div className="mt-4 rounded-xl border border-white/10 bg-[#14171A] p-3 text-xs text-[#A6ABB1]">
             Venue: <strong className="text-[#F5F3EC]">AK BLOCK, Kuppam Engineering College</strong>, Kuppam, Andhra Pradesh
           </div>
           <div className="mt-4 rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 text-xs text-amber-200">

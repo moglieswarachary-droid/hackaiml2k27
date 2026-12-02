@@ -59,7 +59,7 @@ export function VenueSection() {
             </div>
 
             {/* Architectural Vector Blueprint Schematic */}
-            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#D19149] p-4 zo-grid-dark">
+            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#14171A] p-4 zo-grid-dark">
               <svg
                 viewBox="0 0 420 150"
                 className="h-36 w-full"
