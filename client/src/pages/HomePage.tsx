@@ -118,7 +118,7 @@ export function HomePage() {
   return (
     <div className="w-full overflow-x-hidden">
       {/* SECTION 1: HERO (#0B0D0F) */}
-      <section className="relative border-b border-white/10 bg-[#0B0D0F] zo-grid-dark pt-12 pb-16 sm:pt-18 sm:pb-22">
+      <section className="relative border-b border-white/10 bg-[#997E67] zo-grid-dark pt-12 pb-16 sm:pt-18 sm:pb-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <motion.div
@@ -267,7 +267,7 @@ export function HomePage() {
       <IvoryToObsidianTransition />
 
       {/* SECTION 3: WHY PARTICIPATE (#0B0D0F — ASYMMETRIC SPLIT LIST, NO CARDS) */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      <section className="border-b border-white/10 bg-[#997E67] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
@@ -334,8 +334,8 @@ export function HomePage() {
 
       <CyberCircuitBridge />
 
-      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#14171A) */}
-      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#856C57) */}
+      <section className="border-b border-white/10 bg-[#856C57] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
             04 / Official Challenges
@@ -348,7 +348,7 @@ export function HomePage() {
             {problems.map((p, idx) => (
               <div
                 key={p.id}
-                className="flex flex-col justify-between border-t-2 border-[#C6FF45] bg-[#0B0D0F] p-7"
+                className="flex flex-col justify-between border-t-2 border-[#C6FF45] bg-[#997E67] p-7"
               >
                 <div>
                   <div className="flex items-center justify-between font-mono-tech text-xs">
@@ -433,7 +433,7 @@ export function HomePage() {
       <PrismChevronDivider />
 
       {/* SECTION 7: PRIZE POOL (#0B0D0F — EDITORIAL AWARD ROWS) */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      <section className="border-b border-white/10 bg-[#997E67] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -495,7 +495,7 @@ export function HomePage() {
             <div className="mt-7">
               <Link
                 to="/register"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#0B0D0F] px-6 py-3.5 text-sm font-semibold text-[#F5F3EC] transition hover:bg-[#292D32]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#997E67] px-6 py-3.5 text-sm font-semibold text-[#F5F3EC] transition hover:bg-[#292D32]"
               >
                 <span>Register for Your Pass</span>
                 <ArrowUpRight className="h-4 w-4 text-[#C6FF45]" />
@@ -504,7 +504,7 @@ export function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="rounded-3xl bg-[#0B0D0F] p-7 text-[#F5F3EC] shadow-2xl">
+            <div className="rounded-3xl bg-[#997E67] p-7 text-[#F5F3EC] shadow-2xl">
               <div className="flex items-center justify-between border-b border-white/12 pb-4">
                 <div>
                   <div className="font-mono-tech text-[10px] tracking-widest text-[#C6FF45]">
@@ -542,8 +542,8 @@ export function HomePage() {
 
       <GoldAllianceRibbon />
 
-      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#14171A) */}
-      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#856C57) */}
+      <section className="border-b border-white/10 bg-[#856C57] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -620,7 +620,7 @@ export function HomePage() {
       <TerminalCommandSeam />
 
       {/* SECTION 12: FAQ (#0B0D0F — MINIMAL HAIRLINE ACCORDION) */}
-      <section className="bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      <section className="bg-[#997E67] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
             10 / Knowledge Base

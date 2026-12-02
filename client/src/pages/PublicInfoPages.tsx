@@ -279,7 +279,7 @@ export function FaqPage() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search questions..."
-          className="w-full rounded-xl border border-white/12 bg-[#14171A] py-2.5 pl-10 pr-4 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+          className="w-full rounded-xl border border-white/12 bg-[#856C57] py-2.5 pl-10 pr-4 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
         />
       </div>
       <div className="mt-8 divide-y divide-white/10 border-y border-white/10">
@@ -396,7 +396,7 @@ export function ContactPage() {
             placeholder="Your Full Name"
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <input
             required
@@ -404,14 +404,14 @@ export function ContactPage() {
             placeholder="Email Address"
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <input
             required
             placeholder="Subject"
             value={form.subject}
             onChange={(e) => setForm({ ...form, subject: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <textarea
             required
@@ -419,7 +419,7 @@ export function ContactPage() {
             placeholder="How can we help?"
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
-            className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+            className="w-full rounded-xl border border-white/12 bg-[#997E67] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
           />
           <button
             type="submit"
