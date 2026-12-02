@@ -111,11 +111,24 @@ html.theme-light .bg-\[\#14171A\] {
   color: #0B0D0F !important;
 }
 
+html.theme-light .bg-\[\#0B0D0F\]\/75,
 html.theme-light .bg-\[\#0B0D0F\]\/85,
 html.theme-light .bg-\[\#0B0D0F\]\/95,
 html.theme-light .bg-\[\#14171A\]\/50 {
-  background-color: rgba(245, 243, 236, 0.88) !important;
+  background-color: rgba(245, 243, 236, 0.9) !important;
   color: #0B0D0F !important;
+}
+
+html.theme-light a.bg-\[\#F5F3EC\],
+html.theme-light button.bg-\[\#F5F3EC\] {
+  background-color: #0B0D0F !important;
+  color: #F5F3EC !important;
+}
+
+html.theme-light a.bg-\[\#F5F3EC\]:hover,
+html.theme-light button.bg-\[\#F5F3EC\]:hover {
+  background-color: #292D32 !important;
+  color: #C6FF45 !important;
 }
 
 html.theme-light .text-\[\#F5F3EC\] {
