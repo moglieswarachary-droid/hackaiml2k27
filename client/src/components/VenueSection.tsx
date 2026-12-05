@@ -5,10 +5,10 @@ export const AK_BLOCK_MAPS_URL =
 
 export function VenueSection() {
   return (
-    <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+    <section className="border-b border-white/10 bg-[#171717] py-20 text-[#F5F3EC]">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-6">
-          <div className="font-mono-tech text-[11px] font-bold uppercase tracking-[0.2em] text-[#C6FF45]">
+          <div className="font-mono-tech text-[11px] font-bold uppercase tracking-[0.2em] text-[#FFF21A]">
             Official Event Venue
           </div>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] sm:text-5xl">
@@ -28,7 +28,7 @@ export function VenueSection() {
               href={AK_BLOCK_MAPS_URL}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#F5F3EC] px-5 py-3 text-sm font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#F5F3EC] px-5 py-3 text-sm font-semibold text-[#171717] transition hover:bg-[#FFF21A]"
             >
               <Navigation className="h-4 w-4" />
               Directions on Google Maps
@@ -45,7 +45,7 @@ export function VenueSection() {
                   <Building2 className="h-5 w-5" />
                 </div>
                 <div>
-                  <div className="font-mono-tech text-[10px] uppercase tracking-widest text-[#C6FF45]">
+                  <div className="font-mono-tech text-[10px] uppercase tracking-widest text-[#FFF21A]">
                     Campus Schematic
                   </div>
                   <div className="font-display text-base font-semibold text-[#F5F3EC]">
@@ -59,7 +59,7 @@ export function VenueSection() {
             </div>
 
             {/* Architectural Vector Blueprint Schematic */}
-            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#14171A] p-4 zo-grid-dark">
+            <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#1F1F1F] p-4 zo-grid-dark">
               <svg
                 viewBox="0 0 420 150"
                 className="h-36 w-full"
@@ -67,28 +67,28 @@ export function VenueSection() {
               >
                 <rect x="24" y="24" width="372" height="102" rx="4" fill="none" stroke="rgba(245,243,236,0.18)" strokeWidth="1" strokeDasharray="4 4" />
                 {/* Main AK Block Wings */}
-                <rect x="48" y="40" width="130" height="70" rx="3" fill="#0B0D0F" stroke="#596BFF" strokeWidth="1.4" />
-                <rect x="192" y="40" width="90" height="70" rx="3" fill="#0B0D0F" stroke="rgba(245,243,236,0.35)" strokeWidth="1.2" />
-                <rect x="296" y="40" width="76" height="70" rx="3" fill="#0B0D0F" stroke="#C6FF45" strokeWidth="1.4" />
+                <rect x="48" y="40" width="130" height="70" rx="3" fill="#171717" stroke="#596BFF" strokeWidth="1.4" />
+                <rect x="192" y="40" width="90" height="70" rx="3" fill="#171717" stroke="rgba(245,243,236,0.35)" strokeWidth="1.2" />
+                <rect x="296" y="40" width="76" height="70" rx="3" fill="#171717" stroke="#FFF21A" strokeWidth="1.4" />
                 {/* Labels */}
                 <text x="113" y="72" textAnchor="middle" fill="#F5F3EC" fontSize="9" fontFamily="monospace">HACKING BAYS</text>
                 <text x="113" y="86" textAnchor="middle" fill="#A6ABB1" fontSize="7" fontFamily="monospace">CSE (AI &amp; ML)</text>
                 <text x="237" y="72" textAnchor="middle" fill="#F5F3EC" fontSize="9" fontFamily="monospace">CHECK-IN</text>
                 <text x="237" y="86" textAnchor="middle" fill="#A6ABB1" fontSize="7" fontFamily="monospace">QR DESK</text>
-                <text x="334" y="72" textAnchor="middle" fill="#C6FF45" fontSize="9" fontFamily="monospace">JURY</text>
+                <text x="334" y="72" textAnchor="middle" fill="#FFF21A" fontSize="9" fontFamily="monospace">JURY</text>
                 <text x="334" y="86" textAnchor="middle" fill="#A6ABB1" fontSize="7" fontFamily="monospace">STAGE</text>
               </svg>
 
               <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-3 text-xs text-[#A6ABB1]">
                 <div className="flex items-center gap-2">
-                  <MapPin className="h-3.5 w-3.5 shrink-0 text-[#C6FF45]" />
+                  <MapPin className="h-3.5 w-3.5 shrink-0 text-[#FFF21A]" />
                   <span>Kuppam Engineering College, Kuppam, AP</span>
                 </div>
                 <a
                   href={AK_BLOCK_MAPS_URL}
                   target="_blank"
                   rel="noreferrer"
-                  className="font-mono-tech font-semibold text-[#C6FF45] hover:underline"
+                  className="font-mono-tech font-semibold text-[#FFF21A] hover:underline"
                 >
                   OPEN MAP →
                 </a>

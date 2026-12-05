@@ -117,9 +117,39 @@ export function HomePage() {
 
   return (
     <div className="w-full overflow-x-hidden">
-      {/* SECTION 1: HERO (#0B0D0F) */}
-      <section className="relative border-b border-white/10 bg-[#0B0D0F] zo-grid-dark pt-12 pb-16 sm:pt-18 sm:pb-22">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      {/* SECTION 1: HERO (#171717 CHARCOAL + LUMINOUS LEMON WAVE) */}
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#171717] zo-grid-dark pt-12 pb-16 sm:pt-18 sm:pb-22">
+        {/* Flowing luminous Lemon (#FFF21A) abstract studio wave */}
+        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+          <div className="absolute -top-24 right-[-6%] h-[420px] w-[520px] rounded-full bg-[#FFF21A]/[0.09] blur-[110px]" />
+          <svg
+            viewBox="0 0 1440 520"
+            preserveAspectRatio="none"
+            className="absolute bottom-0 left-0 h-[340px] w-full opacity-80 sm:h-[420px]"
+          >
+            <defs>
+              <linearGradient id="lemonWaveGrad" x1="0%" y1="50%" x2="100%" y2="20%">
+                <stop offset="0%" stopColor="#FFF21A" stopOpacity="0" />
+                <stop offset="45%" stopColor="#FFF21A" stopOpacity="0.16" />
+                <stop offset="80%" stopColor="#FFF21A" stopOpacity="0.34" />
+                <stop offset="100%" stopColor="#FFF21A" stopOpacity="0.06" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M0,410 C280,460 540,260 860,310 C1120,350 1280,150 1440,180 L1440,520 L0,520 Z"
+              fill="url(#lemonWaveGrad)"
+            />
+            <path
+              d="M0,410 C280,460 540,260 860,310 C1120,350 1280,150 1440,180"
+              fill="none"
+              stroke="#FFF21A"
+              strokeWidth="1.5"
+              strokeOpacity="0.45"
+            />
+          </svg>
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
@@ -128,7 +158,7 @@ export function HomePage() {
               className="min-w-0 lg:col-span-7"
             >
               <div className="inline-flex max-w-full flex-wrap items-center gap-2.5 font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#A6ABB1]">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#C6FF45]" />
+                <span className="h-1.5 w-1.5 rounded-full bg-[#FFF21A]" />
                 <span>National Level Hackathon</span>
                 <span className="text-[#292D32]">/</span>
                 <span className="text-[#F5F3EC]">Kuppam Engineering College • CSE (AI &amp; ML)</span>
@@ -137,7 +167,7 @@ export function HomePage() {
               <h1 className="mt-6 font-display text-[clamp(2.35rem,5.4vw,4.35rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#F5F3EC]">
                 ZERO-ONE
                 <span className="mt-2 block font-normal text-[#A6ABB1]">
-                  BEYOND THE <span className="text-[#C6FF45]">BINARY.</span>
+                  BEYOND THE <span className="text-[#FFF21A]">BINARY.</span>
                 </span>
               </h1>
 
@@ -149,16 +179,16 @@ export function HomePage() {
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
                   to="/register"
-                  className="inline-flex items-center gap-2.5 rounded-xl bg-[#F5F3EC] px-6 py-3.5 text-sm font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45]"
+                  className="inline-flex items-center gap-2.5 rounded-full bg-[#FFF21A] px-7 py-3.5 text-sm font-semibold text-[#171717] shadow-[0_14px_34px_-10px_rgba(255,242,26,0.5)] transition hover:-translate-y-0.5 hover:bg-[#FFF666]"
                 >
                   <span>Register Now</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </Link>
                 <Link
                   to="/tracks"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3.5 text-sm font-medium text-[#F5F3EC] transition hover:border-[#F5F3EC]/50 hover:bg-white/[0.04]"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-6 py-3.5 text-sm font-medium text-[#F5F3EC] backdrop-blur-md transition hover:border-[#FFF21A]/50 hover:bg-white/[0.06]"
                 >
-                  <Compass className="h-4 w-4 text-[#596BFF]" />
+                  <Compass className="h-4 w-4 text-[#FFF21A]" />
                   <span>Explore Tracks</span>
                 </Link>
               </div>
@@ -207,7 +237,7 @@ export function HomePage() {
               <div className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#A6ABB1]">
                 Prize Pool
               </div>
-              <div className="mt-2 font-display text-sm font-medium text-[#C6FF45]">
+              <div className="mt-2 font-display text-sm font-medium text-[#FFF21A]">
                 {topPrize}
               </div>
             </div>
@@ -219,7 +249,7 @@ export function HomePage() {
       <ConferenceMarquee />
 
       {/* SECTION 2: EVENT OVERVIEW (#F5F3EC WARM WHITE — OVERSIZED EDITORIAL STATS) */}
-      <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] zo-grid-ivory sm:py-24">
+      <section className="border-b border-[#171717]/10 bg-[#F5F3EC] py-20 text-[#171717] zo-grid-ivory sm:py-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -243,7 +273,7 @@ export function HomePage() {
             </div>
           </div>
 
-          <div className="mt-16 grid grid-cols-2 divide-y divide-[#0B0D0F]/12 border-y border-[#0B0D0F]/12 lg:grid-cols-4 lg:divide-x lg:divide-y-0">
+          <div className="mt-16 grid grid-cols-2 divide-y divide-[#171717]/12 border-y border-[#171717]/12 lg:grid-cols-4 lg:divide-x lg:divide-y-0">
             {[
               { label: 'Innovation Tracks', value: stats?.totalTracks ?? tracks.length ?? 12 },
               { label: 'Official Challenges', value: problems.length },
@@ -254,7 +284,7 @@ export function HomePage() {
                 <div className="font-mono-tech text-[11px] uppercase tracking-[0.16em] text-[#292D32]/70">
                   0{idx + 1} / {stat.label}
                 </div>
-                <div className="mt-4 font-display text-5xl font-semibold tracking-[-0.03em] text-[#0B0D0F] sm:text-6xl">
+                <div className="mt-4 font-display text-5xl font-semibold tracking-[-0.03em] text-[#171717] sm:text-6xl">
                   {stat.value}
                 </div>
               </div>
@@ -266,11 +296,11 @@ export function HomePage() {
       {/* BOTTOM SEAM: ARCHITECTURAL STEPPED TRANSITION */}
       <IvoryToObsidianTransition />
 
-      {/* SECTION 3: WHY PARTICIPATE (#0B0D0F — ASYMMETRIC SPLIT LIST, NO CARDS) */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 3: WHY PARTICIPATE (#171717 — ASYMMETRIC SPLIT LIST, NO CARDS) */}
+      <section className="border-b border-white/10 bg-[#171717] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+            <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
               02 / Why Participate
             </div>
             <h2 className="mt-3 font-display text-3xl font-semibold leading-tight tracking-[-0.025em] sm:text-5xl">
@@ -313,10 +343,10 @@ export function HomePage() {
                 className="group flex flex-col justify-between gap-2 px-2 py-6 transition-colors hover:bg-white/[0.025] sm:flex-row sm:items-baseline sm:gap-8"
               >
                 <div className="flex items-baseline gap-4">
-                  <span className="font-mono-tech text-xs text-[#A6ABB1] transition-colors group-hover:text-[#C6FF45]">
+                  <span className="font-mono-tech text-xs text-[#A6ABB1] transition-colors group-hover:text-[#FFF21A]">
                     0{idx + 1}
                   </span>
-                  <h3 className="font-display text-lg font-medium text-[#F5F3EC] transition-transform duration-200 group-hover:translate-x-1 group-hover:text-[#C6FF45]">
+                  <h3 className="font-display text-lg font-medium text-[#F5F3EC] transition-transform duration-200 group-hover:translate-x-1 group-hover:text-[#FFF21A]">
                     {item.title}
                   </h3>
                 </div>
@@ -324,7 +354,7 @@ export function HomePage() {
                   <p className="text-sm text-[#A6ABB1] transition-colors group-hover:text-[#F5F3EC]/90">
                     {item.desc}
                   </p>
-                  <ArrowUpRight className="h-4 w-4 shrink-0 text-[#C6FF45] opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0" />
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-[#FFF21A] opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0" />
                 </div>
               </motion.div>
             ))}
@@ -334,10 +364,10 @@ export function HomePage() {
 
       <CyberCircuitBridge />
 
-      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#14171A) */}
-      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 4: EXACTLY THREE OFFICIAL PROBLEM STATEMENTS (#1F1F1F) */}
+      <section className="border-b border-white/10 bg-[#1F1F1F] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
             04 / Official Challenges
           </div>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] sm:text-5xl">
@@ -348,7 +378,7 @@ export function HomePage() {
             {problems.map((p, idx) => (
               <div
                 key={p.id}
-                className="flex flex-col justify-between border-t-2 border-[#C6FF45] bg-[#0B0D0F] p-7"
+                className="flex flex-col justify-between border-t-2 border-[#FFF21A] bg-[#171717] p-7"
               >
                 <div>
                   <div className="flex items-center justify-between font-mono-tech text-xs">
@@ -356,7 +386,7 @@ export function HomePage() {
                       type="button"
                       onClick={() => handleCopyCode(p.code)}
                       title="Copy Problem ID"
-                      className="inline-flex items-center gap-1.5 text-[#C6FF45] hover:underline cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-[#FFF21A] hover:underline cursor-pointer"
                     >
                       <span>{p.code}</span>
                       {copiedCode === p.code ? (
@@ -379,7 +409,7 @@ export function HomePage() {
                 <button
                   type="button"
                   onClick={() => setSelectedProblem(p)}
-                  className="mt-8 inline-flex items-center justify-between border-t border-white/10 pt-4 font-mono-tech text-xs font-medium text-[#F5F3EC] transition hover:text-[#C6FF45]"
+                  className="mt-8 inline-flex items-center justify-between border-t border-white/10 pt-4 font-mono-tech text-xs font-medium text-[#F5F3EC] transition hover:text-[#FFF21A]"
                 >
                   <span>View Specification</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -393,7 +423,7 @@ export function HomePage() {
       <WaveHorizonTransition />
 
       {/* SECTION 6: TIMELINE (#F5F3EC WARM WHITE — HORIZONTAL RAIL ON DESKTOP) */}
-      <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] sm:py-24">
+      <section className="border-b border-[#171717]/10 bg-[#F5F3EC] py-20 text-[#171717] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -404,18 +434,18 @@ export function HomePage() {
                 Event Timeline
               </h2>
             </div>
-            <Link to="/schedule" className="font-mono-tech text-xs font-semibold text-[#0B0D0F] hover:text-[#596BFF]">
+            <Link to="/schedule" className="font-mono-tech text-xs font-semibold text-[#171717] hover:text-[#596BFF]">
               FULL SCHEDULE →
             </Link>
           </div>
 
-          <div className="mt-12 grid gap-8 border-t border-[#0B0D0F]/15 pt-8 md:grid-cols-3 lg:grid-cols-5">
+          <div className="mt-12 grid gap-8 border-t border-[#171717]/15 pt-8 md:grid-cols-3 lg:grid-cols-5">
             {schedule.slice(0, 5).map((item, idx) => (
               <div key={item.id} className="relative">
                 <div className="font-mono-tech text-[10px] font-semibold uppercase tracking-widest text-[#596BFF]">
                   0{idx + 1} / {item.phase}
                 </div>
-                <h3 className="mt-2.5 font-display text-base font-semibold text-[#0B0D0F]">
+                <h3 className="mt-2.5 font-display text-base font-semibold text-[#171717]">
                   {item.title}
                 </h3>
                 <div className="mt-2 font-mono-tech text-xs text-[#292D32]/70">
@@ -432,19 +462,19 @@ export function HomePage() {
 
       <PrismChevronDivider />
 
-      {/* SECTION 7: PRIZE POOL (#0B0D0F — EDITORIAL AWARD ROWS) */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 7: PRIZE POOL (#171717 — EDITORIAL AWARD ROWS) */}
+      <section className="border-b border-white/10 bg-[#171717] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+              <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
                 06 / Awards &amp; Recognition
               </div>
               <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] sm:text-5xl">
                 Prize Pool
               </h2>
             </div>
-            <Link to="/prizes" className="font-mono-tech text-xs text-[#A6ABB1] hover:text-[#C6FF45]">
+            <Link to="/prizes" className="font-mono-tech text-xs text-[#A6ABB1] hover:text-[#FFF21A]">
               VIEW ALL AWARDS →
             </Link>
           </div>
@@ -459,7 +489,7 @@ export function HomePage() {
                 transition={{ duration: 0.35, delay: i * 0.05 }}
                 className="group grid items-center gap-4 px-2 py-7 transition-colors hover:bg-white/[0.025] sm:grid-cols-12"
               >
-                <div className="flex items-center gap-3 font-mono-tech text-xs uppercase tracking-widest text-[#A6ABB1] transition-colors group-hover:text-[#C6FF45] sm:col-span-3">
+                <div className="flex items-center gap-3 font-mono-tech text-xs uppercase tracking-widest text-[#A6ABB1] transition-colors group-hover:text-[#FFF21A] sm:col-span-3">
                   <span>0{i + 1}</span>
                   <span>/</span>
                   <span>{p.rank}</span>
@@ -469,7 +499,7 @@ export function HomePage() {
                 </div>
                 <div className="flex items-center justify-between gap-4 text-sm text-[#A6ABB1] sm:col-span-5">
                   <span className="transition-colors group-hover:text-[#F5F3EC]/90">{p.perks}</span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0 text-[#C6FF45] opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0" />
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-[#FFF21A] opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0" />
                 </div>
               </motion.div>
             ))}
@@ -480,7 +510,7 @@ export function HomePage() {
       <BarcodeScannerSeam />
 
       {/* SECTION 8: DIGITAL IDENTITY (#F5F3EC WARM WHITE) */}
-      <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F] sm:py-24">
+      <section className="border-b border-[#171717]/10 bg-[#F5F3EC] py-20 text-[#171717] sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <div className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.2em] text-[#596BFF]">
@@ -495,19 +525,19 @@ export function HomePage() {
             <div className="mt-7">
               <Link
                 to="/register"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#0B0D0F] px-6 py-3.5 text-sm font-semibold text-[#F5F3EC] transition hover:bg-[#292D32]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#171717] px-6 py-3.5 text-sm font-semibold text-[#F5F3EC] transition hover:bg-[#292D32]"
               >
                 <span>Register for Your Pass</span>
-                <ArrowUpRight className="h-4 w-4 text-[#C6FF45]" />
+                <ArrowUpRight className="h-4 w-4 text-[#FFF21A]" />
               </Link>
             </div>
           </div>
 
           <div className="lg:col-span-6">
-            <div className="rounded-3xl bg-[#0B0D0F] p-7 text-[#F5F3EC] shadow-2xl">
+            <div className="rounded-3xl bg-[#171717] p-7 text-[#F5F3EC] shadow-2xl">
               <div className="flex items-center justify-between border-b border-white/12 pb-4">
                 <div>
-                  <div className="font-mono-tech text-[10px] tracking-widest text-[#C6FF45]">
+                  <div className="font-mono-tech text-[10px] tracking-widest text-[#FFF21A]">
                     ZERO-ONE HACKATHON • KEC CSE (AI &amp; ML)
                   </div>
                   <div className="mt-1 font-display text-lg font-semibold">BEYOND THE BINARY.</div>
@@ -522,11 +552,11 @@ export function HomePage() {
                   <div className="mt-1 font-mono-tech text-xl font-semibold text-[#F5F3EC]">
                     {config?.idPrefix || 'KEC26'}-P-000001
                   </div>
-                  <div className="mt-2 inline-block rounded bg-[#292D32] px-2.5 py-0.5 font-mono-tech text-[10px] text-[#C6FF45]">
+                  <div className="mt-2 inline-block rounded bg-[#292D32] px-2.5 py-0.5 font-mono-tech text-[10px] text-[#FFF21A]">
                     AK BLOCK • VERIFIED
                   </div>
                 </div>
-                <div className="flex h-20 w-20 items-center justify-center rounded-xl bg-[#F5F3EC] text-[#0B0D0F]">
+                <div className="flex h-20 w-20 items-center justify-center rounded-xl bg-[#F5F3EC] text-[#171717]">
                   <QrCode className="h-12 w-12" />
                 </div>
               </div>
@@ -542,19 +572,19 @@ export function HomePage() {
 
       <OrbitalPartnerHalo />
 
-      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#14171A) */}
-      <section className="border-b border-white/10 bg-[#14171A] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 10: SPONSORS — 4 OFFICIAL TIERS (#1F1F1F) */}
+      <section className="border-b border-white/10 bg-[#1F1F1F] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+              <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
                 08 / Official Sponsorship Tiers
               </div>
               <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] sm:text-5xl">
                 Partners &amp; Sponsors
               </h2>
             </div>
-            <Link to="/sponsors" className="font-mono-tech text-xs text-[#A6ABB1] hover:text-[#C6FF45]">
+            <Link to="/sponsors" className="font-mono-tech text-xs text-[#A6ABB1] hover:text-[#FFF21A]">
               VIEW ALL TIERS →
             </Link>
           </div>
@@ -567,7 +597,7 @@ export function HomePage() {
       <DiagonalSlantCut />
 
       {/* SECTION 11: ORGANIZING COMMITTEE (#F5F3EC WARM WHITE) */}
-      <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F]">
+      <section className="border-b border-[#171717]/10 bg-[#F5F3EC] py-20 text-[#171717]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -578,7 +608,7 @@ export function HomePage() {
                 Organizing Committee
               </h2>
             </div>
-            <Link to="/committee" className="font-mono-tech text-xs font-semibold text-[#0B0D0F] hover:text-[#596BFF]">
+            <Link to="/committee" className="font-mono-tech text-xs font-semibold text-[#171717] hover:text-[#596BFF]">
               VIEW ALL →
             </Link>
           </div>
@@ -594,7 +624,7 @@ export function HomePage() {
                   <div className="font-mono-tech text-[10px] font-semibold uppercase tracking-widest text-[#596BFF]">
                     {slot.role}
                   </div>
-                  <div className="mt-2 font-display text-base font-semibold text-[#0B0D0F]">
+                  <div className="mt-2 font-display text-base font-semibold text-[#171717]">
                     Details announced soon
                   </div>
                   <div className="mt-1 text-xs text-[#292D32]/70">{slot.dept}</div>
@@ -619,10 +649,10 @@ export function HomePage() {
 
       <TerminalCommandSeam />
 
-      {/* SECTION 12: FAQ (#0B0D0F — MINIMAL HAIRLINE ACCORDION) */}
-      <section className="bg-[#0B0D0F] py-20 text-[#F5F3EC] sm:py-24">
+      {/* SECTION 12: FAQ (#171717 — MINIMAL HAIRLINE ACCORDION) */}
+      <section className="bg-[#171717] py-20 text-[#F5F3EC] sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
             10 / Knowledge Base
           </div>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] sm:text-4xl">
@@ -642,7 +672,7 @@ export function HomePage() {
                       {f.question}
                     </span>
                     {isOpen ? (
-                      <Minus className="h-4 w-4 shrink-0 text-[#C6FF45]" />
+                      <Minus className="h-4 w-4 shrink-0 text-[#FFF21A]" />
                     ) : (
                       <Plus className="h-4 w-4 shrink-0 text-[#A6ABB1]" />
                     )}
@@ -671,7 +701,7 @@ export function HomePage() {
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <div className="font-mono-tech text-xs font-semibold text-[#C6FF45]">
+                <div className="font-mono-tech text-xs font-semibold text-[#FFF21A]">
                   {selectedProblem.code} • {selectedProblem.track.name} • {selectedProblem.difficulty}
                 </div>
                 <h3 className="mt-2 font-display text-2xl font-semibold text-[#F5F3EC]">
@@ -710,7 +740,7 @@ export function HomePage() {
             <div className="mt-6 flex justify-end border-t border-white/10 pt-4">
               <Link
                 to="/register"
-                className="rounded-xl bg-[#F5F3EC] px-5 py-2.5 text-xs font-semibold text-[#0B0D0F] hover:bg-[#C6FF45]"
+                className="rounded-xl bg-[#F5F3EC] px-5 py-2.5 text-xs font-semibold text-[#171717] hover:bg-[#FFF21A]"
               >
                 Register &amp; Solve This Challenge
               </Link>

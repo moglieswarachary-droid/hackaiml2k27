@@ -5,7 +5,7 @@ export function TracksPage() {
   const { tracks } = useEvent();
 
   return (
-    <div className="bg-[#F5F3EC] text-[#0B0D0F] zo-grid-ivory">
+    <div className="bg-[#F5F3EC] text-[#171717] zo-grid-ivory">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
         <div className="font-mono-tech text-xs font-semibold uppercase tracking-widest text-[#596BFF]">
           Domain Architecture // {tracks.length} Tracks

@@ -134,7 +134,7 @@ export function JudgingPage() {
                               });
                             }
                           }}
-                          className="rounded-lg bg-[#C6FF45] px-3 py-1 font-bold text-[#101114]"
+                          className="rounded-lg bg-[#FFF21A] px-3 py-1 font-bold text-[#101114]"
                         >
                           Evaluate Project
                         </button>
@@ -151,7 +151,7 @@ export function JudgingPage() {
 
         <div className="lab-card-dark rounded-2xl p-6">
           <h2 className="flex items-center gap-2 font-display text-lg font-bold text-white">
-            <Award className="h-5 w-5 text-[#C6FF45]" /> Evaluation Rubric (100 pts)
+            <Award className="h-5 w-5 text-[#FFF21A]" /> Evaluation Rubric (100 pts)
           </h2>
           {!selectedSubId ? (
             <p className="mt-4 text-sm text-slate-400">

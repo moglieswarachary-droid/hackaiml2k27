@@ -188,7 +188,7 @@ export function RegisterPage() {
           </h1>
           <p className="mt-2 text-sm text-slate-300">
             Your unique Registration ID is{' '}
-            <span className="font-mono-tech font-bold text-[#C6FF45]">
+            <span className="font-mono-tech font-bold text-[#FFF21A]">
               {confirmation.registrationCode}
             </span>
           </p>
@@ -198,7 +198,7 @@ export function RegisterPage() {
               <span className="font-mono-tech text-[#596BFF]">{confirmation.teamInviteCode}</span>
             </p>
           )}
-          <div className="mt-4 rounded-xl border border-white/10 bg-[#14171A] p-3 text-xs text-[#A6ABB1]">
+          <div className="mt-4 rounded-xl border border-white/10 bg-[#1F1F1F] p-3 text-xs text-[#A6ABB1]">
             Venue: <strong className="text-[#F5F3EC]">AK BLOCK, Kuppam Engineering College</strong>, Kuppam, Andhra Pradesh
           </div>
           <div className="mt-4 rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 text-xs text-amber-200">
@@ -218,7 +218,7 @@ export function RegisterPage() {
           )}
           <Link
             to="/dashboard"
-            className="mt-6 inline-block rounded-xl bg-[#C6FF45] px-6 py-3 text-sm font-bold text-[#101114] hover:bg-[#b3eb36]"
+            className="mt-6 inline-block rounded-xl bg-[#FFF21A] px-6 py-3 text-sm font-bold text-[#101114] hover:bg-[#b3eb36]"
           >
             Open Participant Dashboard
           </Link>
@@ -231,7 +231,7 @@ export function RegisterPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
-      <div className="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#C6FF45]">
+      <div className="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#FFF21A]">
         ZERO-ONE // National Level Hackathon
       </div>
       <h1 className="mt-2 font-editorial text-3xl font-extrabold text-[#F5F3EC] sm:text-4xl">
@@ -239,7 +239,7 @@ export function RegisterPage() {
       </h1>
       <p className="mt-2 text-xs text-[#A6ABB1]">
         Already registered?{' '}
-        <Link to="/login" className="font-semibold text-[#C6FF45] hover:underline">
+        <Link to="/login" className="font-semibold text-[#FFF21A] hover:underline">
           Access your Participant Dashboard →
         </Link>
       </p>
@@ -253,7 +253,7 @@ export function RegisterPage() {
             <div key={s} className="flex flex-1 items-center gap-2">
               <div
                 className={`h-2 w-full rounded-full transition-colors ${
-                  active ? 'bg-gradient-to-r from-[#C6FF45] to-[#596BFF]' : 'bg-white/10'
+                  active ? 'bg-gradient-to-r from-[#FFF21A] to-[#596BFF]' : 'bg-white/10'
                 }`}
               />
             </div>
@@ -283,7 +283,7 @@ export function RegisterPage() {
                   onClick={() => setRegistrationType('TEAM')}
                   className={`rounded-2xl border p-5 text-left transition ${
                     registrationType === 'TEAM'
-                      ? 'border-[#C6FF45] bg-[#C6FF45]/15'
+                      ? 'border-[#FFF21A] bg-[#FFF21A]/15'
                       : 'border-white/10 bg-[#101114]'
                   }`}
                 >
@@ -300,11 +300,11 @@ export function RegisterPage() {
                   onClick={() => setRegistrationType('INDIVIDUAL')}
                   className={`rounded-2xl border p-5 text-left transition ${
                     registrationType === 'INDIVIDUAL'
-                      ? 'border-[#C6FF45] bg-[#C6FF45]/15'
+                      ? 'border-[#FFF21A] bg-[#FFF21A]/15'
                       : 'border-white/10 bg-[#101114]'
                   }`}
                 >
-                  <User className="h-6 w-6 text-[#C6FF45]" />
+                  <User className="h-6 w-6 text-[#FFF21A]" />
                   <div className="mt-3 font-display text-lg font-bold text-white">
                     Individual Participant
                   </div>
@@ -323,7 +323,7 @@ export function RegisterPage() {
                 required
                 value={trackId || tracks[0]?.id || ''}
                 onChange={(e) => setTrackId(e.target.value)}
-                className="w-full rounded-xl border border-white/12 bg-[#101114] px-3.5 py-3 text-sm text-white focus:border-[#C6FF45] focus:outline-none"
+                className="w-full rounded-xl border border-white/12 bg-[#101114] px-3.5 py-3 text-sm text-white focus:border-[#FFF21A] focus:outline-none"
               >
                 {tracks.map((t) => (
                   <option key={t.id} value={t.id}>
@@ -598,7 +598,7 @@ export function RegisterPage() {
             <button
               type="button"
               onClick={handleNextStep}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#C6FF45] px-5 py-2.5 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FFF21A] px-5 py-2.5 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
             >
               Continue <ArrowRight className="h-4 w-4" />
             </button>

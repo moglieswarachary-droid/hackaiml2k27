@@ -19,7 +19,7 @@ export function ZeroOneLogo({
           width="42"
           height="34"
           rx="9"
-          fill={light ? '#0B0D0F' : 'rgba(255,255,255,0.06)'}
+          fill={light ? '#171717' : 'rgba(255,255,255,0.06)'}
           stroke={light ? 'rgba(11,13,15,0.2)' : 'rgba(255,255,255,0.16)'}
           strokeWidth="1.2"
         />
@@ -40,7 +40,7 @@ export function ZeroOneLogo({
         <path
           d="M28.5 12.2L32 9.2V26.8M29 26.8H35"
           fill="none"
-          stroke="#C6FF45"
+          stroke="#FFF21A"
           strokeWidth="2.6"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -51,10 +51,10 @@ export function ZeroOneLogo({
         <div className="leading-none">
           <div
             className={`font-editorial text-sm font-extrabold tracking-tight sm:text-base ${
-              light ? 'text-[#0B0D0F]' : 'text-[#F5F3EC]'
+              light ? 'text-[#171717]' : 'text-[#F5F3EC]'
             }`}
           >
-            ZERO<span className="text-[#C6FF45]">-</span>ONE
+            ZERO<span className="text-[#FFF21A]">-</span>ONE
           </div>
           <div className="mt-0.5 font-mono-tech text-[9px] tracking-[0.18em] text-[#A6ABB1]">
             KEC // CSE (AI &amp; ML)

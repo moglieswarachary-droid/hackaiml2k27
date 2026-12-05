@@ -32,23 +32,23 @@ function RoboSvgIcon({ size = 28 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 48 48" fill="none" aria-hidden="true">
       <line x1="24" y1="7" x2="24" y2="13" stroke="#A6ABB1" strokeWidth="2.4" strokeLinecap="round" />
-      <circle cx="24" cy="5.5" r="2.4" fill="#C6FF45" />
+      <circle cx="24" cy="5.5" r="2.4" fill="#FFF21A" />
       <rect
         x="10"
         y="13"
         width="28"
         height="22"
         rx="7.5"
-        fill="#14171A"
+        fill="#1F1F1F"
         stroke="#F5F3EC"
         strokeOpacity="0.32"
         strokeWidth="1.5"
       />
       <rect x="6" y="19.5" width="3.5" height="9" rx="1.75" fill="#596BFF" />
       <rect x="38.5" y="19.5" width="3.5" height="9" rx="1.75" fill="#596BFF" />
-      <rect x="14" y="18" width="20" height="9" rx="4" fill="#0B0D0F" />
-      <circle cx="19.5" cy="22.5" r="2" fill="#C6FF45" />
-      <circle cx="28.5" cy="22.5" r="2" fill="#C6FF45" />
+      <rect x="14" y="18" width="20" height="9" rx="4" fill="#171717" />
+      <circle cx="19.5" cy="22.5" r="2" fill="#FFF21A" />
+      <circle cx="28.5" cy="22.5" r="2" fill="#FFF21A" />
       <line x1="18.5" y1="30.5" x2="29.5" y2="30.5" stroke="#A6ABB1" strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   );
@@ -171,12 +171,12 @@ export function RoboChatbot() {
               exit={{ opacity: 0, y: 10, scale: 0.96 }}
               transition={{ duration: 0.2 }}
               onPointerDownCapture={(e) => e.stopPropagation()}
-              className="mb-3 flex h-[480px] w-[calc(100vw-24px)] max-w-[376px] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#0B0D0F]/95 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
+              className="mb-3 flex h-[480px] w-[calc(100vw-24px)] max-w-[376px] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#171717]/95 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
             >
               {/* Clean Header */}
-              <div className="flex items-center justify-between border-b border-white/10 bg-[#14171A] px-4 py-3">
+              <div className="flex items-center justify-between border-b border-white/10 bg-[#1F1F1F] px-4 py-3">
                 <div className="flex items-center gap-2.5">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#0B0D0F]">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#171717]">
                     <RoboSvgIcon size={22} />
                   </div>
                   <div>
@@ -184,7 +184,7 @@ export function RoboChatbot() {
                       ZERO-ONE Assistant
                     </div>
                     <div className="flex items-center gap-1.5 font-mono-tech text-[10px] text-[#A6ABB1]">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#C6FF45]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#FFF21A]" />
                       <span>LIVE • 5 LANGUAGES</span>
                     </div>
                   </div>
@@ -202,7 +202,7 @@ export function RoboChatbot() {
                     title={voiceEnabled ? 'Mute Voice' : 'Enable Voice'}
                     className={`rounded-lg p-1.5 transition cursor-pointer ${
                       voiceEnabled
-                        ? 'bg-white/10 text-[#C6FF45]'
+                        ? 'bg-white/10 text-[#FFF21A]'
                         : 'text-[#A6ABB1] hover:text-[#F5F3EC]'
                     }`}
                   >
@@ -220,7 +220,7 @@ export function RoboChatbot() {
               </div>
 
               {/* Clean Segmented 5-Language Bar (No Scrollbar) */}
-              <div className="grid grid-cols-5 gap-1 border-b border-white/10 bg-[#0B0D0F] p-1.5">
+              <div className="grid grid-cols-5 gap-1 border-b border-white/10 bg-[#171717] p-1.5">
                 {LANGUAGES.map((l) => (
                   <button
                     key={l.code}
@@ -228,7 +228,7 @@ export function RoboChatbot() {
                     onClick={() => handleLanguageChange(l.code)}
                     className={`rounded-lg py-1.5 font-mono-tech text-[11px] font-medium transition cursor-pointer ${
                       lang === l.code
-                        ? 'bg-[#F5F3EC] font-semibold text-[#0B0D0F]'
+                        ? 'bg-[#F5F3EC] font-semibold text-[#171717]'
                         : 'text-[#A6ABB1] hover:bg-white/5 hover:text-[#F5F3EC]'
                     }`}
                   >
@@ -250,7 +250,7 @@ export function RoboChatbot() {
                       className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
                         m.sender === 'user'
                           ? 'bg-[#596BFF] text-white'
-                          : 'border border-white/10 bg-[#14171A] text-[#F5F3EC]'
+                          : 'border border-white/10 bg-[#1F1F1F] text-[#F5F3EC]'
                       }`}
                     >
                       <p>{m.text}</p>
@@ -259,7 +259,7 @@ export function RoboChatbot() {
                           <button
                             type="button"
                             onClick={() => speakText(m.text, m.lang)}
-                            className="inline-flex items-center gap-1 font-mono-tech text-[10px] text-[#A6ABB1] hover:text-[#C6FF45] cursor-pointer"
+                            className="inline-flex items-center gap-1 font-mono-tech text-[10px] text-[#A6ABB1] hover:text-[#FFF21A] cursor-pointer"
                           >
                             <Volume2 className="h-3 w-3" /> Listen
                           </button>
@@ -268,7 +268,7 @@ export function RoboChatbot() {
                               href={AK_BLOCK_MAPS_URL}
                               target="_blank"
                               rel="noreferrer"
-                              className="inline-flex items-center gap-1 rounded-md bg-[#F5F3EC] px-2 py-0.5 font-mono-tech text-[10px] font-semibold text-[#0B0D0F] hover:bg-[#C6FF45]"
+                              className="inline-flex items-center gap-1 rounded-md bg-[#F5F3EC] px-2 py-0.5 font-mono-tech text-[10px] font-semibold text-[#171717] hover:bg-[#FFF21A]"
                             >
                               <MapPin className="h-3 w-3" /> Directions on Google Maps
                             </a>
@@ -277,7 +277,7 @@ export function RoboChatbot() {
                             <Link
                               to="/register"
                               onClick={() => setOpen(false)}
-                              className="inline-flex items-center gap-1 rounded-md bg-[#F5F3EC] px-2 py-0.5 font-mono-tech text-[10px] font-semibold text-[#0B0D0F] hover:bg-[#C6FF45]"
+                              className="inline-flex items-center gap-1 rounded-md bg-[#F5F3EC] px-2 py-0.5 font-mono-tech text-[10px] font-semibold text-[#171717] hover:bg-[#FFF21A]"
                             >
                               Register <ArrowUpRight className="h-3 w-3" />
                             </Link>
@@ -289,7 +289,7 @@ export function RoboChatbot() {
                 ))}
                 {loading && (
                   <div className="flex items-start">
-                    <div className="rounded-2xl border border-white/10 bg-[#14171A] px-3.5 py-2 font-mono-tech text-[11px] text-[#A6ABB1]">
+                    <div className="rounded-2xl border border-white/10 bg-[#1F1F1F] px-3.5 py-2 font-mono-tech text-[11px] text-[#A6ABB1]">
                       Thinking...
                     </div>
                   </div>
@@ -298,13 +298,13 @@ export function RoboChatbot() {
               </div>
 
               {/* Clean Wrapped Quick Topics (No Ugly Horizontal Scrollbar) */}
-              <div className="flex flex-wrap gap-1.5 border-t border-white/8 bg-[#14171A]/60 px-3 py-2.5">
+              <div className="flex flex-wrap gap-1.5 border-t border-white/8 bg-[#1F1F1F]/60 px-3 py-2.5">
                 {QUICK_TOPICS[lang].map((t) => (
                   <button
                     key={t.intent}
                     type="button"
                     onClick={() => handleQuickTopic(t.label)}
-                    className="rounded-lg border border-white/10 bg-[#0B0D0F] px-2.5 py-1 text-[11px] text-[#A6ABB1] transition hover:border-white/25 hover:text-[#F5F3EC] cursor-pointer"
+                    className="rounded-lg border border-white/10 bg-[#171717] px-2.5 py-1 text-[11px] text-[#A6ABB1] transition hover:border-white/25 hover:text-[#F5F3EC] cursor-pointer"
                   >
                     {t.label}
                   </button>
@@ -314,7 +314,7 @@ export function RoboChatbot() {
               {/* Input */}
               <form
                 onSubmit={handleSubmit}
-                className="flex items-center gap-2 border-t border-white/10 bg-[#0B0D0F] px-3.5 py-2.5"
+                className="flex items-center gap-2 border-t border-white/10 bg-[#171717] px-3.5 py-2.5"
               >
                 <input
                   value={input}
@@ -326,7 +326,7 @@ export function RoboChatbot() {
                   type="submit"
                   disabled={loading}
                   aria-label="Send message"
-                  className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#F5F3EC] text-[#0B0D0F] transition hover:bg-[#C6FF45] disabled:opacity-40 cursor-pointer"
+                  className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#F5F3EC] text-[#171717] transition hover:bg-[#FFF21A] disabled:opacity-40 cursor-pointer"
                 >
                   <Send className="h-3.5 w-3.5" />
                 </button>
@@ -346,7 +346,7 @@ export function RoboChatbot() {
           whileTap={{ scale: 0.94 }}
           aria-label="Open ZERO-ONE Robo Guide"
           title="ZERO-ONE Robo Guide — Drag to move • Click to open"
-          className="group relative flex h-14 w-14 items-center justify-center rounded-full border border-white/18 bg-[#14171A]/90 shadow-[0_14px_36px_-8px_rgba(0,0,0,0.85)] backdrop-blur-xl transition-colors hover:border-[#C6FF45] cursor-grab active:cursor-grabbing"
+          className="group relative flex h-14 w-14 items-center justify-center rounded-full border border-white/18 bg-[#1F1F1F]/90 shadow-[0_14px_36px_-8px_rgba(0,0,0,0.85)] backdrop-blur-xl transition-colors hover:border-[#FFF21A] cursor-grab active:cursor-grabbing"
         >
           <motion.div
             animate={open ? { y: 0 } : { y: [0, -3, 0] }}
@@ -360,8 +360,8 @@ export function RoboChatbot() {
           </motion.div>
           {!open && (
             <span className="absolute right-0.5 top-0.5 flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#C6FF45] opacity-70" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#C6FF45]" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FFF21A] opacity-70" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#FFF21A]" />
             </span>
           )}
         </motion.button>

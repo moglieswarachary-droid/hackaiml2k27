@@ -6,9 +6,9 @@ export function AboutPage() {
   return (
     <div className="w-full">
       {/* Dark Editorial Intro */}
-      <section className="border-b border-white/10 bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+      <section className="border-b border-white/10 bg-[#171717] py-20 text-[#F5F3EC]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
             ZERO-ONE // BEYOND THE BINARY.
           </div>
           <h1 className="mt-4 max-w-4xl font-display text-4xl font-semibold leading-[1.08] tracking-[-0.03em] sm:text-6xl">
@@ -26,9 +26,9 @@ export function AboutPage() {
       </section>
 
       {/* Warm White Institutional & Departmental Split */}
-      <section className="border-b border-[#0B0D0F]/10 bg-[#F5F3EC] py-20 text-[#0B0D0F]">
+      <section className="border-b border-[#171717]/10 bg-[#F5F3EC] py-20 text-[#171717]">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 md:grid-cols-2">
-          <div className="border-t border-[#0B0D0F]/15 pt-6">
+          <div className="border-t border-[#171717]/15 pt-6">
             <div className="font-mono-tech text-[11px] font-medium uppercase tracking-widest text-[#596BFF]">
               01 / Institution
             </div>
@@ -40,7 +40,7 @@ export function AboutPage() {
             </p>
           </div>
 
-          <div className="border-t border-[#0B0D0F]/15 pt-6">
+          <div className="border-t border-[#171717]/15 pt-6">
             <div className="font-mono-tech text-[11px] font-medium uppercase tracking-widest text-[#596BFF]">
               02 / Department
             </div>
@@ -52,7 +52,7 @@ export function AboutPage() {
             </p>
           </div>
 
-          <div className="border-t border-[#0B0D0F]/15 pt-6">
+          <div className="border-t border-[#171717]/15 pt-6">
             <div className="font-mono-tech text-[11px] font-medium uppercase tracking-widest text-[#596BFF]">
               03 / Vision &amp; Mission
             </div>
@@ -64,7 +64,7 @@ export function AboutPage() {
             </p>
           </div>
 
-          <div className="border-t border-[#0B0D0F]/15 pt-6">
+          <div className="border-t border-[#171717]/15 pt-6">
             <div className="font-mono-tech text-[11px] font-medium uppercase tracking-widest text-[#596BFF]">
               04 / Objectives
             </div>
@@ -81,9 +81,9 @@ export function AboutPage() {
       </section>
 
       {/* Hairline-Divided 5 Key Event Benefits */}
-      <section className="bg-[#0B0D0F] py-20 text-[#F5F3EC]">
+      <section className="bg-[#171717] py-20 text-[#F5F3EC]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C6FF45]">
+          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#FFF21A]">
             Why Participate
           </div>
           <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">
@@ -99,7 +99,7 @@ export function AboutPage() {
             ].map((b, idx) => (
               <div key={b.title} className="flex flex-col justify-between gap-2 py-6 sm:flex-row sm:items-baseline">
                 <div className="flex items-baseline gap-4">
-                  <span className="font-mono-tech text-xs text-[#C6FF45]">0{idx + 1}</span>
+                  <span className="font-mono-tech text-xs text-[#FFF21A]">0{idx + 1}</span>
                   <span className="font-display text-lg font-medium text-[#F5F3EC]">{b.title}</span>
                 </div>
                 <span className="text-sm text-[#A6ABB1]">{b.desc}</span>

@@ -59,8 +59,8 @@ export function TrackCard({
         to={`/tracks/${track.slug}`}
         className={`group flex h-full flex-col justify-between rounded-2xl border p-6 transition-all ${
           isDarkCard
-            ? 'border-[#0B0D0F] bg-[#0B0D0F] text-[#F5F3EC] hover:border-[#C6FF45]'
-            : 'border-[#0B0D0F]/10 bg-white text-[#0B0D0F] hover:border-[#0B0D0F]'
+            ? 'border-[#171717] bg-[#171717] text-[#F5F3EC] hover:border-[#FFF21A]'
+            : 'border-[#171717]/10 bg-white text-[#171717] hover:border-[#171717]'
         }`}
       >
         <div>
@@ -68,7 +68,7 @@ export function TrackCard({
             <span
               className={`font-mono-tech text-[11px] font-medium tracking-widest ${
                 isDarkCard
-                  ? 'text-[#C6FF45]'
+                  ? 'text-[#FFF21A]'
                   : isCobalt
                   ? 'text-[#596BFF]'
                   : 'text-[#292D32]/65'
@@ -79,10 +79,10 @@ export function TrackCard({
             <div
               className={`flex h-9 w-9 items-center justify-center rounded-xl transition-colors ${
                 isDarkCard
-                  ? 'bg-[#14171A] text-[#F5F3EC] group-hover:text-[#C6FF45]'
+                  ? 'bg-[#1F1F1F] text-[#F5F3EC] group-hover:text-[#FFF21A]'
                   : isCobalt
                   ? 'bg-[#596BFF]/10 text-[#596BFF]'
-                  : 'bg-[#F5F3EC] text-[#0B0D0F]'
+                  : 'bg-[#F5F3EC] text-[#171717]'
               }`}
             >
               <Icon className="h-4 w-4" />
@@ -103,7 +103,7 @@ export function TrackCard({
 
         <div
           className={`mt-6 flex items-center justify-between border-t pt-4 ${
-            isDarkCard ? 'border-white/10' : 'border-[#0B0D0F]/10'
+            isDarkCard ? 'border-white/10' : 'border-[#171717]/10'
           }`}
         >
           <span className="font-mono-tech text-[11px] opacity-70">
@@ -111,7 +111,7 @@ export function TrackCard({
           </span>
           <span
             className={`inline-flex items-center gap-1 font-mono-tech text-xs font-medium ${
-              isDarkCard ? 'text-[#C6FF45]' : 'text-[#0B0D0F]'
+              isDarkCard ? 'text-[#FFF21A]' : 'text-[#171717]'
             }`}
           >
             Explore <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

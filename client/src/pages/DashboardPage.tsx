@@ -165,7 +165,7 @@ export function DashboardPage() {
                 onClick={() => setTab(item.id)}
                 className={`flex shrink-0 whitespace-nowrap items-center gap-2.5 rounded-xl px-3 py-2.5 text-xs font-medium transition cursor-pointer ${
                   tab === item.id
-                    ? 'bg-[#C6FF45] font-bold text-[#0B0D0F]'
+                    ? 'bg-[#FFF21A] font-bold text-[#171717]'
                     : 'text-slate-300 hover:bg-white/5'
                 }`}
               >
@@ -207,7 +207,7 @@ export function DashboardPage() {
                 </div>
                 <div className="rounded-xl border border-white/10 bg-[#101114] p-4">
                   <div className="font-mono-tech text-[10px] text-slate-400">PARTICIPANT ID</div>
-                  <div className="mt-1 font-mono-tech text-sm font-bold text-[#C6FF45]">
+                  <div className="mt-1 font-mono-tech text-sm font-bold text-[#FFF21A]">
                     {data?.participantId?.code || 'PENDING'}
                   </div>
                 </div>
@@ -273,7 +273,7 @@ export function DashboardPage() {
                           {m.role}
                         </span>
                       </div>
-                      <span className="font-mono-tech text-xs text-[#C6FF45]">
+                      <span className="font-mono-tech text-xs text-[#FFF21A]">
                         {m.participant.participantId?.code || 'PENDING'}
                       </span>
                     </div>
@@ -383,7 +383,7 @@ export function DashboardPage() {
               <button
                 type="button"
                 onClick={() => handleSaveSubmission(true)}
-                className="rounded-xl bg-[#C6FF45] px-5 py-2.5 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
+                className="rounded-xl bg-[#FFF21A] px-5 py-2.5 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
               >
                 Submit Final Project
               </button>
@@ -401,7 +401,7 @@ export function DashboardPage() {
             ) : (
               announcements.map((a) => (
                 <div key={a.id} className="rounded-xl border border-white/10 bg-[#101114] p-4">
-                  <div className="font-mono-tech text-[10px] text-[#C6FF45]">{a.priority}</div>
+                  <div className="font-mono-tech text-[10px] text-[#FFF21A]">{a.priority}</div>
                   <div className="mt-1 font-display text-base font-bold text-white">{a.title}</div>
                   <p className="mt-1 text-xs text-slate-300">{a.content}</p>
                 </div>

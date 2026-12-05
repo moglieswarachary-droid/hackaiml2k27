@@ -36,8 +36,8 @@ export function Navbar() {
       <div
         className={`mx-auto flex max-w-7xl items-center justify-between gap-4 rounded-2xl px-5 py-3.5 transition-all duration-300 sm:px-7 ${
           scrolled
-            ? 'border border-white/12 bg-[#0B0D0F]/85 backdrop-blur-xl shadow-[0_16px_40px_-18px_rgba(0,0,0,0.85)]'
-            : 'border border-white/8 bg-[#14171A]/50 backdrop-blur-md'
+            ? 'border border-white/12 bg-[#171717]/85 backdrop-blur-xl shadow-[0_16px_40px_-18px_rgba(0,0,0,0.85)]'
+            : 'border border-white/8 bg-[#1F1F1F]/50 backdrop-blur-md'
         }`}
       >
         <Link to="/" aria-label="ZERO-ONE Hackathon Home" className="shrink-0">
@@ -59,7 +59,7 @@ export function Navbar() {
                 <>
                   {item.label}
                   {isActive && (
-                    <span className="absolute -bottom-1 left-0 right-0 h-[2px] rounded-full bg-[#C6FF45]" />
+                    <span className="absolute -bottom-1 left-0 right-0 h-[2px] rounded-full bg-[#FFF21A]" />
                   )}
                 </>
               )}
@@ -73,24 +73,24 @@ export function Navbar() {
             onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
             title={theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-[#F5F3EC] transition hover:border-[#C6FF45] cursor-pointer"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-[#F5F3EC] transition hover:border-[#FFF21A] cursor-pointer"
           >
-            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#C6FF45]" /> : <Moon className="h-4 w-4" />}
+            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#FFF21A]" /> : <Moon className="h-4 w-4" />}
           </button>
 
           {user?.participantId && (
             <Link
               to="/dashboard"
-              className="inline-flex whitespace-nowrap items-center gap-1.5 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-[13px] font-medium text-[#F5F3EC] transition hover:border-[#C6FF45]/50"
+              className="inline-flex whitespace-nowrap items-center gap-1.5 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-[13px] font-medium text-[#F5F3EC] transition hover:border-[#FFF21A]/50"
             >
-              <UserCheck className="h-3.5 w-3.5 text-[#C6FF45]" />
+              <UserCheck className="h-3.5 w-3.5 text-[#FFF21A]" />
               <span>Dashboard</span>
             </Link>
           )}
 
           <Link
             to="/register"
-            className="inline-flex whitespace-nowrap items-center gap-2 rounded-xl bg-[#F5F3EC] px-4 py-2.5 text-[13px] font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45]"
+            className="inline-flex whitespace-nowrap items-center gap-2 rounded-xl bg-[#F5F3EC] px-4 py-2.5 text-[13px] font-semibold text-[#171717] transition hover:bg-[#FFF21A]"
           >
             <span>Register Now</span>
             <ArrowUpRight className="h-3.5 w-3.5" />
@@ -104,7 +104,7 @@ export function Navbar() {
             aria-label={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
             className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-[#F5F3EC] cursor-pointer"
           >
-            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#C6FF45]" /> : <Moon className="h-4 w-4" />}
+            {theme === 'dark' ? <Sun className="h-4 w-4 text-[#FFF21A]" /> : <Moon className="h-4 w-4" />}
           </button>
           <button
             type="button"
@@ -117,16 +117,16 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Razor-thin #C6FF45 scroll-progress indicator */}
+      {/* Razor-thin #FFF21A scroll-progress indicator */}
       <div className="mx-auto mt-1 max-w-7xl px-3">
         <motion.div
           style={{ scaleX, transformOrigin: '0% 50%' }}
-          className="h-[2px] w-full rounded-full bg-[#C6FF45]"
+          className="h-[2px] w-full rounded-full bg-[#FFF21A]"
         />
       </div>
 
       {open && (
-        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-white/12 bg-[#0B0D0F]/95 p-5 backdrop-blur-xl lg:hidden">
+        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-white/12 bg-[#171717]/95 p-5 backdrop-blur-xl lg:hidden">
           <div className="grid grid-cols-2 gap-2">
             {publicLinks.map((item) => (
               <NavLink
@@ -135,7 +135,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
                   `rounded-xl px-3.5 py-2.5 text-sm font-medium ${
-                    isActive ? 'bg-white/10 text-[#C6FF45]' : 'text-[#F5F3EC] hover:bg-white/5'
+                    isActive ? 'bg-white/10 text-[#FFF21A]' : 'text-[#F5F3EC] hover:bg-white/5'
                   }`
                 }
               >
@@ -156,7 +156,7 @@ export function Navbar() {
             <Link
               to="/register"
               onClick={() => setOpen(false)}
-              className="rounded-xl bg-[#F5F3EC] py-3 text-center text-sm font-semibold text-[#0B0D0F]"
+              className="rounded-xl bg-[#F5F3EC] py-3 text-center text-sm font-semibold text-[#171717]"
             >
               Register Now
             </Link>

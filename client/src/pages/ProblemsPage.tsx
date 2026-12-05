@@ -42,7 +42,7 @@ export function ProblemsPage() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-      <div className="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#C6FF45]">
+      <div className="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#FFF21A]">
         ZERO-ONE // Official Challenges
       </div>
       <h1 className="mt-2 font-editorial text-4xl font-extrabold text-[#F5F3EC]">
@@ -61,7 +61,7 @@ export function ProblemsPage() {
                   type="button"
                   onClick={() => handleCopyCode(p.code)}
                   title="Copy Problem ID"
-                  className="inline-flex items-center gap-1.5 font-mono-tech text-xs font-bold text-[#C6FF45] hover:underline cursor-pointer"
+                  className="inline-flex items-center gap-1.5 font-mono-tech text-xs font-bold text-[#FFF21A] hover:underline cursor-pointer"
                 >
                   <Terminal className="h-3.5 w-3.5" />
                   <span>{p.code}</span>
@@ -94,7 +94,7 @@ export function ProblemsPage() {
             <button
               type="button"
               onClick={() => setSelected(p)}
-              className="mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 py-2.5 font-mono-tech text-xs font-semibold text-[#C6FF45] hover:border-[#C6FF45]/50"
+              className="mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 py-2.5 font-mono-tech text-xs font-semibold text-[#FFF21A] hover:border-[#FFF21A]/50"
             >
               View Details <ArrowUpRight className="h-3.5 w-3.5" />
             </button>
@@ -113,7 +113,7 @@ export function ProblemsPage() {
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <div className="font-mono-tech text-xs font-bold text-[#C6FF45]">
+                <div className="font-mono-tech text-xs font-bold text-[#FFF21A]">
                   {selected.code} • {selected.track.name} • {selected.difficulty}
                 </div>
                 <h3 className="mt-2 font-editorial text-2xl font-bold text-[#F5F3EC]">
@@ -145,7 +145,7 @@ export function ProblemsPage() {
             <div className="mt-6 flex justify-end border-t border-white/10 pt-4">
               <Link
                 to="/register"
-                className="rounded-xl bg-[#C6FF45] px-5 py-2.5 text-xs font-bold text-[#0B0D0F]"
+                className="rounded-xl bg-[#FFF21A] px-5 py-2.5 text-xs font-bold text-[#171717]"
               >
                 Register Now
               </Link>

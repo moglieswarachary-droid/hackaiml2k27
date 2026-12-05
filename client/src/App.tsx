@@ -89,11 +89,11 @@ function AdminGate({ children }: { children: React.ReactNode }) {
       <div className="mx-auto max-w-md px-4 py-20 sm:px-6">
         <div className="glass-elevated rounded-3xl p-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#C6FF45] text-[#0B0D0F]">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFF21A] text-[#171717]">
               <Shield className="h-5 w-5" />
             </div>
             <div>
-              <div className="font-mono-tech text-[10px] uppercase tracking-widest text-[#C6FF45]">
+              <div className="font-mono-tech text-[10px] uppercase tracking-widest text-[#FFF21A]">
                 ZERO-ONE // RESTRICTED
               </div>
               <h1 className="font-display text-xl font-semibold text-[#F5F3EC]">
@@ -118,7 +118,7 @@ function AdminGate({ children }: { children: React.ReactNode }) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@kec-hackathon.local"
-                className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+                className="w-full rounded-xl border border-white/12 bg-[#171717] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#FFF21A] focus:outline-none"
               />
             </div>
             <div>
@@ -131,13 +131,13 @@ function AdminGate({ children }: { children: React.ReactNode }) {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full rounded-xl border border-white/12 bg-[#0B0D0F] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#C6FF45] focus:outline-none"
+                className="w-full rounded-xl border border-white/12 bg-[#171717] px-3.5 py-2.5 text-sm text-[#F5F3EC] focus:border-[#FFF21A] focus:outline-none"
               />
             </div>
             <button
               type="submit"
               disabled={submitting}
-              className="w-full rounded-xl bg-[#F5F3EC] py-3 text-sm font-semibold text-[#0B0D0F] transition hover:bg-[#C6FF45] disabled:opacity-50"
+              className="w-full rounded-xl bg-[#F5F3EC] py-3 text-sm font-semibold text-[#171717] transition hover:bg-[#FFF21A] disabled:opacity-50"
             >
               {submitting ? 'Authenticating...' : 'Enter Control Centre'}
             </button>
@@ -176,7 +176,7 @@ export function App() {
         <AuthProvider>
           <EventProvider>
           <GlobalShortcuts />
-          <div className="flex min-h-screen flex-col bg-[#0B0D0F] text-[#F5F3EC]">
+          <div className="flex min-h-screen flex-col bg-[#171717] text-[#F5F3EC]">
             <Navbar />
             <main className="flex-1">
               <Suspense fallback={<PageSkeleton />}>

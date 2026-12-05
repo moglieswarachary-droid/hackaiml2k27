@@ -2,11 +2,11 @@
 
 @layer base {
   :root {
-    --zo-dark: #0B0D0F;
-    --zo-dark-2: #14171A;
+    --zo-dark: #171717;
+    --zo-dark-2: #1F1F1F;
     --zo-warm-white: #F5F3EC;
     --zo-graphite: #292D32;
-    --zo-lime: #C6FF45;
+    --zo-lime: #FFF21A;
     --zo-silver: #A6ABB1;
     --zo-cobalt: #596BFF;
   }
@@ -14,14 +14,14 @@
   html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: #0B0D0F;
+    background-color: #171717;
     color: #F5F3EC;
     overflow-x: hidden;
   }
 
   body {
     overflow-x: hidden;
-    background-color: #0B0D0F;
+    background-color: #171717;
     letter-spacing: -0.01em;
   }
 
@@ -64,7 +64,7 @@
 }
 
 .glass-elevated {
-  background: #14171A;
+  background: #1F1F1F;
   border: 1px solid #292D32;
   box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.8);
   transition: border-color 0.25s ease, transform 0.25s ease;
@@ -77,70 +77,70 @@
 .zo-card-ivory {
   background: #FFFFFF;
   border: 1px solid rgba(11, 13, 15, 0.1);
-  color: #0B0D0F;
+  color: #171717;
   transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .zo-card-ivory:hover {
-  border-color: #0B0D0F;
+  border-color: #171717;
   box-shadow: 0 20px 44px -26px rgba(11, 13, 15, 0.22);
 }
 
 .lab-card-dark {
-  background: #14171A;
+  background: #1F1F1F;
   border: 1px solid #292D32;
 }
 
 .lab-card-ivory {
   background: #FFFFFF;
   border: 1px solid rgba(11, 13, 15, 0.1);
-  color: #0B0D0F;
+  color: #171717;
 }
 
 /* Light Mode Theme Overrides */
 html.theme-light,
 html.theme-light body {
   background-color: #F5F3EC !important;
-  color: #0B0D0F !important;
+  color: #171717 !important;
 }
 
-html.theme-light .bg-\[\#0B0D0F\],
+html.theme-light .bg-\[\#171717\],
 html.theme-light .bg-\[\#080A0C\],
-html.theme-light .bg-\[\#14171A\] {
+html.theme-light .bg-\[\#1F1F1F\] {
   background-color: #F5F3EC !important;
-  color: #0B0D0F !important;
+  color: #171717 !important;
 }
 
-html.theme-light .bg-\[\#0B0D0F\]\/75,
-html.theme-light .bg-\[\#0B0D0F\]\/85,
-html.theme-light .bg-\[\#0B0D0F\]\/95,
-html.theme-light .bg-\[\#14171A\]\/50 {
+html.theme-light .bg-\[\#171717\]\/75,
+html.theme-light .bg-\[\#171717\]\/85,
+html.theme-light .bg-\[\#171717\]\/95,
+html.theme-light .bg-\[\#1F1F1F\]\/50 {
   background-color: rgba(245, 243, 236, 0.9) !important;
-  color: #0B0D0F !important;
+  color: #171717 !important;
 }
 
 html.theme-light a.bg-\[\#F5F3EC\],
 html.theme-light button.bg-\[\#F5F3EC\] {
-  background-color: #0B0D0F !important;
+  background-color: #171717 !important;
   color: #F5F3EC !important;
 }
 
 html.theme-light a.bg-\[\#F5F3EC\]:hover,
 html.theme-light button.bg-\[\#F5F3EC\]:hover {
   background-color: #292D32 !important;
-  color: #C6FF45 !important;
+  color: #FFF21A !important;
 }
 
 html.theme-light .text-\[\#F5F3EC\] {
-  color: #0B0D0F !important;
+  color: #171717 !important;
 }
 
 html.theme-light .text-\[\#A6ABB1\] {
   color: #4A4F57 !important;
 }
 
-html.theme-light .text-\[\#C6FF45\] {
-  color: #3D6B00 !important;
+html.theme-light .text-\[\#FFF21A\] {
+  color: #7A6F00 !important;
 }
 
 html.theme-light .border-white\/10,
@@ -155,7 +155,7 @@ html.theme-light .glass-elevated,
 html.theme-light .lab-card-dark {
   background: rgba(255, 255, 255, 0.78) !important;
   border-color: rgba(11, 13, 15, 0.12) !important;
-  color: #0B0D0F !important;
+  color: #171717 !important;
   box-shadow: 0 18px 40px -24px rgba(11, 13, 15, 0.18) !important;
 }
 

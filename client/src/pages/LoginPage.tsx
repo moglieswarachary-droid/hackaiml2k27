@@ -41,7 +41,7 @@ export function LoginPage() {
     <div className="mx-auto max-w-md px-4 py-20 sm:px-6">
       <div className="lab-card-dark rounded-3xl p-8">
         <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#C6FF45] text-[#101114]">
+          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFF21A] text-[#101114]">
             <LogIn className="h-5 w-5" />
           </div>
           <div>
@@ -65,7 +65,7 @@ export function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-xl border border-[#F1EEE5]/15 bg-[#101114] px-3.5 py-2.5 text-sm text-[#F1EEE5] focus:border-[#C6FF45] focus:outline-none"
+              className="w-full rounded-xl border border-[#F1EEE5]/15 bg-[#101114] px-3.5 py-2.5 text-sm text-[#F1EEE5] focus:border-[#FFF21A] focus:outline-none"
               placeholder="you@example.com"
             />
           </div>
@@ -78,14 +78,14 @@ export function LoginPage() {
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-xl border border-[#F1EEE5]/15 bg-[#101114] px-3.5 py-2.5 text-sm text-[#F1EEE5] focus:border-[#C6FF45] focus:outline-none"
+              className="w-full rounded-xl border border-[#F1EEE5]/15 bg-[#101114] px-3.5 py-2.5 text-sm text-[#F1EEE5] focus:border-[#FFF21A] focus:outline-none"
               placeholder="••••••••"
             />
           </div>
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-xl bg-[#C6FF45] py-3 text-sm font-bold text-[#101114] hover:bg-[#d4ff70] disabled:opacity-50"
+            className="w-full rounded-xl bg-[#FFF21A] py-3 text-sm font-bold text-[#101114] hover:bg-[#d4ff70] disabled:opacity-50"
           >
             {loading ? 'Signing in...' : 'Sign In'}
           </button>
@@ -93,7 +93,7 @@ export function LoginPage() {
 
         <p className="mt-6 text-center text-xs text-[#8E929B]">
           New to The Innovation Lab?{' '}
-          <Link to="/register" className="font-semibold text-[#C6FF45] hover:underline">
+          <Link to="/register" className="font-semibold text-[#FFF21A] hover:underline">
             Register Now
           </Link>
         </p>

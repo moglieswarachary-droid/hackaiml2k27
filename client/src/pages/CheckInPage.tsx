@@ -135,12 +135,12 @@ export function CheckInPage() {
         <div className="lab-card-dark space-y-5 rounded-2xl p-6">
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-display text-lg font-bold text-white">
-              <QrCode className="h-5 w-5 text-[#C6FF45]" /> Scanner & Manual Lookup
+              <QrCode className="h-5 w-5 text-[#FFF21A]" /> Scanner & Manual Lookup
             </h2>
             <button
               type="button"
               onClick={toggleCamera}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#C6FF45] px-3.5 py-2 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FFF21A] px-3.5 py-2 text-xs font-bold text-[#101114] hover:bg-[#b3eb36]"
             >
               {cameraActive ? <CameraOff className="h-4 w-4" /> : <Camera className="h-4 w-4" />}
               {cameraActive ? 'Stop Camera' : 'Start Camera Scan'}
@@ -196,7 +196,7 @@ export function CheckInPage() {
               {result.participant && (
                 <div className="mt-4 space-y-1.5 border-t border-white/10 pt-3 text-xs text-slate-200">
                   <div><strong>Name:</strong> {result.participant.name}</div>
-                  <div><strong>Participant ID:</strong> <span className="font-mono-tech text-[#C6FF45]">{result.participant.participantId}</span></div>
+                  <div><strong>Participant ID:</strong> <span className="font-mono-tech text-[#FFF21A]">{result.participant.participantId}</span></div>
                   <div><strong>Team:</strong> {result.participant.team || 'Individual'}</div>
                   <div><strong>College:</strong> {result.participant.college}</div>
                   <div><strong>Registration:</strong> {result.participant.registrationStatus}</div>

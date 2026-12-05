@@ -50,7 +50,7 @@ export function VerifyPage() {
         {result?.valid ? (
           <>
             <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#C6FF45] text-[#101114]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#FFF21A] text-[#101114]">
                 {result.type === 'TEAM_PASS' ? (
                   <Users className="h-6 w-6" />
                 ) : (
@@ -58,7 +58,7 @@ export function VerifyPage() {
                 )}
               </div>
               <div>
-                <div className="font-mono-tech text-xs font-bold tracking-wider text-[#C6FF45]">
+                <div className="font-mono-tech text-xs font-bold tracking-wider text-[#FFF21A]">
                   VALID CREDENTIAL
                 </div>
                 <h1 className="font-editorial text-xl font-bold text-[#F1EEE5]">
@@ -76,7 +76,7 @@ export function VerifyPage() {
                   </div>
                   <div className="flex justify-between gap-2">
                     <span className="text-[#8E929B]">Participant ID</span>
-                    <span className="font-mono-tech font-bold text-[#C6FF45]">
+                    <span className="font-mono-tech font-bold text-[#FFF21A]">
                       {result.participantId}
                     </span>
                   </div>
@@ -95,7 +95,7 @@ export function VerifyPage() {
                   </div>
                   <div className="flex justify-between gap-2">
                     <span className="text-[#8E929B]">Team ID</span>
-                    <span className="font-mono-tech font-bold text-[#C6FF45]">
+                    <span className="font-mono-tech font-bold text-[#FFF21A]">
                       {result.teamId}
                     </span>
                   </div>
@@ -105,7 +105,7 @@ export function VerifyPage() {
                       {result.members.map((m, i) => (
                         <div key={i} className="flex justify-between py-0.5 text-xs">
                           <span className="text-[#F1EEE5]">{m.name}</span>
-                          <span className="font-mono-tech text-[#C6FF45]">{m.participantId}</span>
+                          <span className="font-mono-tech text-[#FFF21A]">{m.participantId}</span>
                         </div>
                       ))}
                     </div>
@@ -114,11 +114,11 @@ export function VerifyPage() {
               )}
               <div className="flex justify-between gap-2 border-t border-[#F1EEE5]/10 pt-2.5">
                 <span className="text-[#8E929B]">Registration Status</span>
-                <span className="font-mono-tech text-[#C6FF45]">{result.registrationStatus}</span>
+                <span className="font-mono-tech text-[#FFF21A]">{result.registrationStatus}</span>
               </div>
               <div className="flex justify-between gap-2">
                 <span className="text-[#8E929B]">Validity Status</span>
-                <span className="font-mono-tech text-[#C6FF45]">{result.status}</span>
+                <span className="font-mono-tech text-[#FFF21A]">{result.status}</span>
               </div>
             </div>
           </>
